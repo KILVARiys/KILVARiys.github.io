@@ -117,6 +117,37 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
 .fl i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--org);display:grid;place-items:center;font:700 15px Outfit,sans-serif;font-style:normal;color:#fff}
 .fl b{display:block;font-weight:600;color:#fff}
 .fl small{color:#9fb3c8;font-size:13.5px}
+/* bots: three price tiers, one example bot per tier */
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:clamp(36px,5vw,64px)}
+.tier{position:relative;display:flex;flex-direction:column;gap:6px;padding:20px 22px;border-radius:20px;border:1.5px dashed var(--line);background:transparent;color:var(--ink);text-decoration:none}
+.tier.has{border-style:solid;background:var(--card);box-shadow:var(--shadow)}
+.tier.cur{border-color:var(--org);box-shadow:0 0 0 1px var(--org),var(--shadow)}
+.tier .tp{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.tier .tp b{font:700 22px Outfit,sans-serif}
+.tier .tp span{font:700 17px Outfit,sans-serif;letter-spacing:.06em;color:color-mix(in srgb,var(--mute) 35%,transparent)}
+.tier .tp span em{font-style:normal;color:var(--org)}
+.tier p{color:var(--mute);font-size:15px}
+.tier .ex{margin-top:auto;padding-top:10px;font-size:14.5px;font-weight:600}
+.tier:not(.has) .ex{color:var(--mute);font-weight:500}
+a.tier{transition:transform .16s var(--ease-out)}
+@media(hover:hover) and (pointer:fine){a.tier:hover{transform:translateY(-2px)}}
+.w .lvl-b{display:inline-flex;margin-left:10px;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--org) 14%,transparent);color:var(--org);font-size:12.5px;font-weight:600;letter-spacing:.02em;text-transform:none;vertical-align:middle}
+.tg{display:flex;flex-direction:column;background:light-dark(#dce8f1,#0e1c2c);min-height:100%}
+.tg-h{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--card);border-bottom:1px solid var(--line)}
+.tg-h i{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#ff9a3c,#ff6a1a);color:#fff;font:700 15px Outfit,sans-serif;font-style:normal}
+.tg-h b{display:block;font-size:15px;font-weight:600}
+.tg-h small{color:var(--mute);font-size:13px}
+.tg-b{display:flex;flex-direction:column;gap:8px;padding:16px clamp(12px,3vw,22px) 18px;flex:1;justify-content:flex-end}
+.tg-day{align-self:center;font-size:12px;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--ink) 18%,transparent);color:#fff}
+.msg{max-width:88%;padding:9px 12px 7px;border-radius:14px;background:var(--card);font-size:14px;line-height:1.45;box-shadow:0 1px 1px rgba(16,34,58,.12)}
+.msg.me{align-self:flex-end;background:light-dark(#e3f7d3,#2b5278);border-bottom-right-radius:4px}
+.msg.bot{border-bottom-left-radius:4px}
+.msg b{font-weight:600}
+.msg time{display:block;text-align:right;font-size:11px;color:var(--mute);margin-top:2px}
+.kb{display:grid;grid-template-columns:1fr 1fr;gap:5px;max-width:88%}
+.kb span{padding:7px 8px;border-radius:9px;background:color-mix(in srgb,var(--ink) 14%,transparent);color:light-dark(#10223a,#e8f1fa);font-size:13px;font-weight:500;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kb span:first-child{grid-column:span 2}
+@media(max-width:600px){.tiers{grid-template-columns:minmax(0,1fr)}}
 .stack-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
 .lang{border-top:4px solid var(--sky);padding-top:14px}
 .lang.o{border-color:var(--org)}
@@ -162,7 +193,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<nav aria-label="Основное меню"><div class="wrap"><a class="logo" href="#top">Портфолио</a><span class="links"><a href="#services">Услуги</a><a href="#works">Сайты</a><a href="#cases">Проекты</a><a href="#stack">Стек</a><a href="#how">Как работаю</a></span><a class="btn" href="https://t.me/Tasts10">Написать в Telegram</a></div></nav>
+<nav aria-label="Основное меню"><div class="wrap"><a class="logo" href="#top">Портфолио</a><span class="links"><a href="#services">Услуги</a><a href="#works">Сайты</a><a href="#bots">Боты</a><a href="#cases">Проекты</a><a href="#stack">Стек</a><a href="#how">Как работаю</a></span><a class="btn" href="https://t.me/Tasts10">Написать в Telegram</a></div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
   <div class="top">
@@ -202,7 +233,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <li>Карточки мастеров и галерея работ с просмотром фото</li>
         </ul>
         <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>адаптив</span></div>
-        <div class="go"><a class="btn" href="beauty-salon/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a></div>
+        <div class="go"><a class="btn" href="beauty-salon/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a><a class="btn ghost" href="#bot-mirra">Бот для этого салона ↓</a></div>
       </div>
     </article>
     <article class="w" style="--acc:#ff6a1a">
@@ -233,6 +264,85 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </ul>
         <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>калькулятор</span><span>запись</span></div>
         <div class="go"><a class="btn" href="car-service/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a></div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="bots" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
+  <div class="sec-h"><h2>Telegram-боты</h2><p>Три уровня по сложности и цене: от простого бота с меню до системы с базой, оплатой и админ-панелью. Для каждого уровня есть рабочий пример.</p></div>
+  <!-- Ladder of tiers. To add a bot: turn its <div class="tier"> into <a class="tier has" href="#bot-ID"> and add an <article> below. -->
+  <div class="tiers">
+    <a class="tier has cur" href="#bot-mirra">
+      <div class="tp"><b>Базовый</b><span><em>₽</em>₽₽</span></div>
+      <p>Бот-визитка: меню, ответы на частые вопросы, приём заявок вам в Telegram.</p>
+      <span class="ex">Пример: бот салона MIRRA ↓</span>
+    </a>
+    <a class="tier has cur" href="#bot-crypto">
+      <div class="tp"><b>Средний</b><span><em>₽₽</em>₽</span></div>
+      <p>Своя логика и база данных, подписки и оплата, админ-панель и рассылки.</p>
+      <span class="ex">Пример: Crypto Alert Bot ↓</span>
+    </a>
+    <div class="tier">
+      <div class="tp"><b>Продвинутый</b><span><em>₽₽₽</em></span></div>
+      <p>Mini App внутри Telegram, интеграции с внешними сервисами, высокая нагрузка.</p>
+      <span class="ex">Пример скоро появится</span>
+    </div>
+  </div>
+  <div class="works">
+    <!-- Bot articles follow the tier order: Базовый, Средний, Продвинутый. Add the next bot after #bot-crypto. -->
+    <article class="w" id="bot-mirra" style="--acc:#b5715a;scroll-margin-top:90px">
+      <div class="shot" role="img" aria-label="Пример записи в Telegram-боте салона MIRRA: подтверждение записи на маникюр 30 ноября в 14:00">
+        <div class="tg" aria-hidden="true">
+          <div class="tg-h"><i style="background:linear-gradient(135deg,#c98a72,#8e5240)">M</i><div><b>MIRRA beauty studio</b><small>бот</small></div></div>
+          <div class="tg-b">
+            <span class="tg-day">Сегодня</span>
+            <div class="msg me">📅 Записаться<time>12:04</time></div>
+            <div class="msg bot"><b>Ваша запись в MIRRA 🌸</b><br><br>Услуга: <b>Маникюр с покрытием гель-лак</b><br>Мастер: Елена Смирнова<br>Дата: 30 ноября, пн<br>Время: <b>14:00–16:00</b><br>Стоимость: 2 400 ₽<time>12:05</time></div>
+            <div class="kb"><span>✅ Подтвердить запись</span><span>✏️ Изменить данные</span><span>◀ Другое время</span></div>
+            <div class="msg bot">✅ Вы успешно записаны в MIRRA!<br>Напомним о визите за 24 и за 2 часа 🌸<time>12:05</time></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="niche">Салон красоты <span class="lvl-b">Базовый уровень</span></span>
+        <h3>Бот салона MIRRA<small>Визитка салона с онлайн-записью на свободное время</small></h3>
+        <p>Клиентка открывает бота, смотрит услуги и цены, выбирает мастера, дату и время и сразу получает подтверждение. Администратор управляет салоном прямо в Telegram: кнопка админ-панели видна только по его Telegram ID.</p>
+        <ul>
+          <li>Запись по шагам: услуга, мастер или «любой свободный», календарь и только свободное время с учётом длительности процедуры</li>
+          <li>Двойная запись невозможна: проверка на сервере, атомарная транзакция и защита в самой базе данных</li>
+          <li>«Мои записи» с отменой и переносом, напоминания за 24 и за 2 часа без повторов</li>
+          <li>Админ-панель в боте: календарь записей, услуги и цены, мастера, графики и отпуска, клиенты, экспорт в Excel</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>aiogram 3</span><span>SQLite</span><span>SQLAlchemy</span><span>Alembic</span></div>
+        <div class="go"><a class="btn" href="https://t.me/Tasts10">Обсудить похожего бота</a><a class="btn ghost" href="beauty-salon/index.html" target="_blank" rel="noopener">Сайт этого салона ↗</a></div>
+      </div>
+    </article>
+    <article class="w" id="bot-crypto" style="--acc:#ff7a1a;scroll-margin-top:90px">
+      <div class="shot" role="img" aria-label="Пример уведомления Crypto Alert Bot в Telegram: Bitcoin опустился ниже заданного уровня 80 000 долларов">
+        <div class="tg" aria-hidden="true">
+          <div class="tg-h"><i>CA</i><div><b>Crypto Alert Bot</b><small>бот</small></div></div>
+          <div class="tg-b">
+            <span class="tg-day">Сегодня</span>
+            <div class="msg me">80 000<time>15:31</time></div>
+            <div class="msg bot">✅ Правило создано: 🔴 BTC ≤ $80 000<time>15:31</time></div>
+            <div class="msg bot"><b>🔴 PRICE ALERT — BITCOIN</b><br><br>Монета: <b>Bitcoin (BTC)</b><br>Текущая цена: <b>$79 950</b><br>Ваш целевой уровень: $80 000<br>Изменение от порога: −0,06%<br>Изменение за 24 часа: −3,66%<br>Время: 15:42 UTC<time>15:42</time></div>
+            <div class="kb"><span>📈 Открыть график</span><span>🔔 Мои уведомления</span><span>✏️ Изменить правило</span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="niche">Криптовалюты <span class="lvl-b">Средний уровень</span></span>
+        <h3>Crypto Alert Bot<small>Уведомления о ценах криптовалют с платной подпиской</small></h3>
+        <p>Пользователь добавляет монеты, задаёт уровни «выше» и «ниже», и бот круглосуточно следит за рынком. Когда цена достигает уровня, приходит сообщение. Бесплатно можно следить за одной монетой, по подписке без ограничений.</p>
+        <ul>
+          <li>Цены с Binance и CoinGecko, резервный источник при сбое, никаких уведомлений по устаревшим котировкам</li>
+          <li>Без спама: повторное уведомление только после того, как цена вернулась за уровень</li>
+          <li>Подписка PREMIUM с оплатой в Telegram Stars, автоактивацией и возвратами</li>
+          <li>Веб-админка: статистика и графики, пользователи, тарифы, рассылки, журнал действий</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>aiogram 3</span><span>PostgreSQL</span><span>Redis</span><span>FastAPI</span><span>Docker</span></div>
+        <div class="go"><a class="btn" href="https://t.me/Tasts10">Обсудить похожего бота</a></div>
       </div>
     </article>
   </div>
