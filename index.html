@@ -3,11 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Портфолио разработчика — боты, сайты, автоматизация</title>
-<meta name="description" content="Разработчик: Telegram-боты и Mini App, сайты для бизнеса, парсеры, программы и автоматизация Excel. Примеры работ и живые проекты с оплатой.">
-<meta name="theme-color" content="#4fb3e8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1d5f8a" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2310223a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff7a1a'/%3E%3C/svg%3E">
+<title>Портфолио разработчика</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,7 +14,7 @@
    COLOUR sky #4fb3e8 band, white, ink #10223a, orange #ff7a1a for what matters; night #0b1726
    TYPE Outfit 600/700 display + Inter text
    LAYOUT title across the top, route full width beneath; phone: route turns vertical */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--mute:light-dark(#4a5b70,#9fb3c8);--sky:light-dark(#4fb3e8,#1d5f8a);--skyp:light-dark(#e6f4fc,#10273d);--org:#ff7a1a;--line:light-dark(#d6e3ee,#1f3852);--card:light-dark(#ffffff,#10223a);--hink:light-dark(#10223a,#e8f1fa);--statbg:light-dark(rgba(255,255,255,.9),#10223a);--ease-out:cubic-bezier(.23,1,.32,1);--shadow:0 1px 2px rgba(16,34,58,.06),0 8px 24px -12px rgba(16,34,58,.18)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--mute:light-dark(#4a5b70,#9fb3c8);--sky:light-dark(#4fb3e8,#1d5f8a);--skyp:light-dark(#e6f4fc,#10273d);--org:#ff7a1a;--line:light-dark(#d6e3ee,#1f3852);--card:light-dark(#ffffff,#10223a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -33,43 +29,40 @@ a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--sky) 92%,transparent);backdrop-filter:blur(8px);padding:12px max(5vw,16px)}
 nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{display:inline-flex;align-items:center;gap:9px;font:700 20px Outfit,sans-serif;text-decoration:none;color:var(--hink)}
-.logo::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--org);box-shadow:0 0 0 4px color-mix(in srgb,var(--org) 25%,transparent)}
-.links{display:flex;gap:4px;flex-wrap:wrap;margin-right:auto;margin-left:14px}
-nav a{text-decoration:none;color:var(--hink);font-weight:500;font-size:15px}
-.links a{padding:6px 10px;border-radius:999px;transition:background-color .15s ease}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--org);color:#fff;text-decoration:none;border:0;font:600 16px Inter,sans-serif;cursor:pointer;transition:transform .16s var(--ease-out),box-shadow .2s ease;box-shadow:0 6px 18px -8px rgba(255,122,26,.7)}
-.btn:active{transform:scale(.97)}
-@media(hover:hover) and (pointer:fine){.links a:hover{background:color-mix(in srgb,var(--hink) 10%,transparent)}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -8px rgba(255,122,26,.75)}.btn:active{transform:scale(.97)}}
+.logo{font:700 22px Outfit,sans-serif;text-decoration:none;color:#10223a;margin-right:auto}
+:root[data-theme=dark] .logo,:root[data-theme=dark] nav a{color:#e8f1fa}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#10223a;font-weight:500;font-size:15px}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--org);color:#fff;font-weight:600;text-decoration:none;border:0;font:600 16px Inter,sans-serif;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
 .btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
 nav .btn{min-height:40px;padding:0 18px;color:#fff}
-.hero{background:var(--sky);color:var(--hink);padding-bottom:0}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:6px 12px 6px 10px;border-radius:999px;background:color-mix(in srgb,var(--statbg) 70%,transparent);margin-bottom:18px}
-.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 3px rgba(47,191,113,.25)}
+.hero{background:var(--sky);color:#10223a;padding-bottom:0}
+:root[data-theme=dark] .hero{color:#e8f1fa}
 .hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end}
 .hero .lead{font-size:18px;margin-top:18px;max-width:34em}
 .hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .hero .ghost{color:inherit;border-color:currentColor}
 .stats{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
-.stat{background:var(--statbg);color:var(--hink);border-radius:18px;padding:14px 20px;display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:center;gap:16px;box-shadow:var(--shadow)}
+.stat{background:rgba(255,255,255,.88);color:#10223a;border-radius:18px;padding:14px 20px;display:grid;grid-template-columns:max-content minmax(0,1fr);align-items:center;gap:16px}
 .stat b{min-width:3.9em}
+:root[data-theme=dark] .stat{background:#10223a;color:#e8f1fa}
 .stat b{display:block;font:700 clamp(30px,3.4vw,42px)/1 Outfit,sans-serif;white-space:nowrap}
 .stat span{font-size:15px;line-height:1.35}
 .stat.o b{color:var(--org)}
 .fig{position:relative;height:330px;margin-top:28px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.fig text{font:600 14px Inter,sans-serif;fill:var(--hink)}
-.fig .st{cursor:pointer;outline:none}
-.fig circle.o{transition:r .2s var(--ease-out)}
-.fig .st:focus-visible circle.o{stroke:var(--org)}
-@media(hover:hover) and (pointer:fine){.fig .st:hover circle.o{r:17}}
+.fig text{font:600 14px Inter,sans-serif;fill:#10223a}
+:root[data-theme=dark] .fig text{fill:#e8f1fa}
+.fig .st{cursor:pointer}
+.fig .st:hover circle.o{r:17}
 .ground{height:26px;background:var(--bg);border-radius:26px 26px 0 0;margin-top:-1px}
 .sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:34px}
 .sec-h p{color:var(--mute);font-size:17px}
 .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
-.s{border:1px solid var(--line);border-radius:20px;padding:22px;background:var(--card);display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;scroll-margin-top:90px;transition:border-color .2s ease,box-shadow .2s ease}
-@media(hover:hover) and (pointer:fine){.s:hover{box-shadow:var(--shadow)}}
+.s{border:1px solid var(--line);border-radius:20px;padding:22px;background:var(--card);display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;scroll-margin-top:90px;transition:border-color .2s}
 .s:target,.s.hl{border-color:var(--org);box-shadow:0 0 0 2px var(--org)}
 .s .n{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--skyp);font:700 20px Outfit,sans-serif;color:var(--ink)}
 .s.top .n{background:var(--org);color:#fff}
@@ -77,28 +70,6 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
 .s ul{margin:10px 0 0;padding-left:18px;font-size:15px}
 .s li{margin:3px 0}
 .lvl{font-size:13px;color:var(--mute);margin-bottom:4px}
-.works{display:grid;gap:clamp(40px,6vw,88px)}
-.w{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.w:nth-child(even) .shot{order:2}
-.shot{display:block;text-decoration:none;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:0 2px 4px rgba(16,34,58,.05),0 24px 48px -24px rgba(16,34,58,.35);overflow:hidden;transition:transform .3s var(--ease-out),box-shadow .3s ease}
-.bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--skyp)}
-.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
-.bar span{margin-left:10px;flex:1;font-size:12.5px;color:var(--mute);background:var(--card);border-radius:999px;padding:3px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.shot .pic{aspect-ratio:16/10;overflow:hidden;background:var(--skyp)}
-.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s var(--ease-out)}
-@media(hover:hover) and (pointer:fine){.shot:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(16,34,58,.05),0 32px 56px -24px rgba(16,34,58,.45)}.shot:hover img{transform:scale(1.025)}}
-.shot:active{transform:scale(.99)}
-.w .niche{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
-.w .niche::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--acc)}
-.w h3{font-size:clamp(26px,2.6vw,34px);margin-top:10px}
-.w h3 small{display:block;font:500 16px Inter,sans-serif;letter-spacing:0;color:var(--mute);margin-top:6px}
-.w p{color:var(--mute);margin-top:14px}
-.w ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
-.w li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:15.5px}
-.w li::before{content:"";width:22px;height:22px;border-radius:50%;background:color-mix(in srgb,var(--acc) 18%,transparent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff7a1a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat;margin-top:1px}
-.w .tags{margin-top:18px}
-.w .go{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.w .go .btn{min-height:44px;font-size:15px}
 .cases{background:var(--skyp)}
 .cg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
 .c{background:var(--card);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px;grid-column:span 2}
@@ -147,35 +118,30 @@ nav .btn{min-height:40px;padding:0 18px;color:#fff}
 .ok{color:#9fe3b8;font-size:14px}
 .contacts{display:grid;gap:12px;margin-top:26px}
 .ct{display:flex;flex-direction:column;background:#17304d;border-radius:16px;padding:14px 18px;text-decoration:none;color:#e8f1fa;border:1.5px solid transparent}
-.ct{transition:border-color .15s ease}
-@media(hover:hover) and (pointer:fine){.ct:hover{border-color:var(--org)}.chips button:hover{border-color:#6f8fb3}}
-.chips button{transition:background-color .15s ease,border-color .15s ease}
-.chips button:active{transform:scale(.97)}
+.ct:hover{border-color:var(--org)}
 .ct small{color:#9fb3c8;font-size:13px}
 .ct b{font:600 20px Outfit,sans-serif;overflow-wrap:anywhere}
 footer{background:#0a1626;color:#9fb3c8;font-size:14px;padding:22px max(5vw,16px)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:900px){.hero .top,.sec-h,.why,.cta .wrap,.w{grid-template-columns:minmax(0,1fr)}.w:nth-child(even) .shot{order:0}.cg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.c,.c.big{grid-column:span 1}.c.main{grid-column:span 2;grid-template-columns:minmax(0,1fr)}.c.wide{grid-column:span 2;grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:24px}}
+@media(max-width:900px){.hero .top,.sec-h,.why,.cta .wrap{grid-template-columns:minmax(0,1fr)}.cg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.c,.c.big{grid-column:span 1}.c.main{grid-column:span 2;grid-template-columns:minmax(0,1fr)}.c.wide{grid-column:span 2;grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:24px}}
 @media(max-width:600px){nav .links{display:none}.cg{grid-template-columns:minmax(0,1fr)}.c.main,.c.wide{grid-column:span 1}.fig{height:560px}.steps{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){nav .links{display:none}nav .wrap{justify-content:space-between}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.shot,.shot img,.fig circle.o{transition:none}.btn:hover,.shot:hover{transform:none}.shot:hover img{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
 <body>
-<nav aria-label="Основное меню"><div class="wrap"><a class="logo" href="#top">killouha</a><span class="links"><a href="#services">Услуги</a><a href="#works">Сайты</a><a href="#cases">Проекты</a><a href="#stack">Стек</a><a href="#how">Как работаю</a></span><a class="btn" href="https://t.me/killouha">Написать в Telegram</a></div></nav>
+<nav><div class="wrap"><span class="links" style="margin-right:auto"><a href="#services">Услуги</a><a href="#cases">Проекты</a><a href="#stack">Стек</a><a href="#how">Как работаю</a></span><a class="btn" href="https://t.me/Tasts10">Написать в Telegram</a></div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
   <div class="top">
     <div>
-      <span class="eyebrow">Беру новые задачи</span>
       <h1>От Excel-таблицы до Telegram-бота с Mini App. Довожу задачу до результата.</h1>
-      <p class="lead">Разработчик с опытом 3 года. Делаю сайты для бизнеса, Telegram-ботов и Mini App, парсеры, программы и автоматизацию таблиц. Свой сервис с ботом и оплатой веду сам, так что знаю, как это работает в бою.</p>
-      <div class="acts"><a class="btn" href="https://t.me/killouha">Обсудить задачу в Telegram</a><a class="btn ghost" href="#works">Смотреть работы</a></div>
+      <p class="lead">Разработчик с опытом 3 года. Заполняю таблицы, пишу консольные и десктопные программы, парсеры, Telegram-ботов и Mini App. Свой сервис с ботом и оплатой веду сам, так что знаю, как это работает в бою.</p>
+      <div class="acts"><a class="btn" href="https://t.me/Tasts10">Обсудить задачу в Telegram</a><a class="btn ghost" href="#cases">Смотреть проекты</a></div>
     </div>
     <div class="stats">
       <div class="stat o"><b>3 года</b><span>в программировании</span></div>
-      <div class="stat"><b>7</b><span>направлений: от таблиц до Mini App</span></div>
-      <div class="stat"><b>24/7</b><span>работает мой собственный сервис с оплатой</span></div>
+      <div class="stat"><b>6</b><span>языков и технологий</span></div>
+      <div class="stat"><b>6</b><span>направлений: от таблиц до Mini App</span></div>
     </div>
   </div>
   <div class="fig" id="fig" aria-label="Линия услуг: от простых задач к сложным"><svg id="route"></svg></div>
@@ -183,59 +149,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="ground"></div>
 
 <section class="band" id="services" style="padding-top:20px"><div class="wrap">
-  <div class="sec-h"><h2>Что я делаю</h2><p>Семь станций одной линии. Можно заказать одну задачу на 15 минут, а можно проект целиком: бот, сайт внутри Telegram, сервер и оплату.</p></div>
+  <div class="sec-h"><h2>Что я делаю</h2><p>Шесть станций одной линии. Можно заказать одну задачу на 15 минут, а можно проект целиком: бот, сайт внутри Telegram, сервер и оплату.</p></div>
   <div class="svc" id="svc"></div>
-</div></section>
-
-<section class="band" id="works" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
-  <div class="sec-h"><h2>Сайты для бизнеса</h2><p>Три демо-сайта под разные ниши. У каждого свой характер, адаптив под телефон и рабочие интерактивные блоки: запись, фильтры, калькуляторы. Откройте и попробуйте сами.</p></div>
-  <div class="works">
-    <article class="w" style="--acc:#b5715a">
-      <a class="shot" href="beauty-salon/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт студии красоты MIRRA"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>демо · студия красоты</span></div><div class="pic"><img src="img/works/beauty-salon.jpg" alt="Главный экран сайта студии красоты MIRRA" width="1200" height="750" loading="lazy" decoding="async"></div></a>
-      <div>
-        <span class="niche">Студия красоты</span>
-        <h3>MIRRA<small>Мягкий, тёплый сайт для салона, который продаёт запись</small></h3>
-        <p>Задача такого сайта: чтобы гостья за минуту нашла услугу, выбрала мастера и записалась, не звоня администратору.</p>
-        <ul>
-          <li>Онлайн-запись: услуга, мастер, дата и свободное время</li>
-          <li>Прайс по вкладкам: волосы, ногти, лицо, брови</li>
-          <li>Карточки мастеров и галерея работ с просмотром фото</li>
-        </ul>
-        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>адаптив</span></div>
-        <div class="go"><a class="btn" href="beauty-salon/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a></div>
-      </div>
-    </article>
-    <article class="w" style="--acc:#ff6a1a">
-      <a class="shot" href="car-dealer/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт автосалона NORD MOTORS"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>демо · автосалон</span></div><div class="pic"><img src="img/works/car-dealer.jpg" alt="Главный экран сайта автосалона NORD MOTORS" width="1200" height="750" loading="lazy" decoding="async"></div></a>
-      <div>
-        <span class="niche">Автосалон</span>
-        <h3>NORD MOTORS<small>Тёмный премиальный каталог с расчётом кредита</small></h3>
-        <p>Покупатель сразу видит машины в наличии, подбирает по бюджету и оставляет заявку на тест-драйв.</p>
-        <ul>
-          <li>Каталог с фильтрами по марке, кузову и цене, избранное</li>
-          <li>Кредитный калькулятор: платёж считается на лету</li>
-          <li>Оценка trade-in и форма заявки на тест-драйв</li>
-        </ul>
-        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>фильтры</span><span>калькулятор</span></div>
-        <div class="go"><a class="btn" href="car-dealer/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a></div>
-      </div>
-    </article>
-    <article class="w" style="--acc:#e6b800">
-      <a class="shot" href="car-service/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт автосервиса ТОРК"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>демо · автосервис</span></div><div class="pic"><img src="img/works/car-service.jpg" alt="Главный экран сайта автосервиса ТОРК" width="1200" height="750" loading="lazy" decoding="async"></div></a>
-      <div>
-        <span class="niche">Автосервис</span>
-        <h3>ТОРК<small>Честный сайт сервиса: цена известна до ремонта</small></h3>
-        <p>Главное для клиента автосервиса: понять стоимость заранее и видеть, что происходит с машиной. Сайт отвечает на оба вопроса.</p>
-        <ul>
-          <li>Калькулятор стоимости работ с учётом класса машины</li>
-          <li>Проверка статуса ремонта по номеру заказа</li>
-          <li>Запись на свободный слот и ответы на частые вопросы</li>
-        </ul>
-        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>калькулятор</span><span>запись</span></div>
-        <div class="go"><a class="btn" href="car-service/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a></div>
-      </div>
-    </article>
-  </div>
 </div></section>
 
 <section class="band cases" id="cases"><div class="wrap">
@@ -306,7 +221,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div>
     <h2>Расскажите о задаче, и я скажу, как её решить</h2>
     <p>Пишите в Telegram или на почту, отвечаю быстро. Чтобы сразу перейти к делу, соберите короткое ТЗ в форме и вставьте его в сообщение.</p>
-    <div class="contacts"><a class="ct" href="https://t.me/killouha"><small>Telegram</small><b>@killouha</b></a><a class="ct" href="mailto:seremenko135@gmail.com"><small>Почта</small><b>seremenko135@gmail.com</b></a></div>
+    <div class="contacts"><a class="ct" href="https://t.me/Tasts10"><small>Telegram</small><b>@Tasts10</b></a><a class="ct" href="mailto:seremenko135@gmail.com"><small>Почта</small><b>seremenko135@gmail.com</b></a></div>
   </div>
   <div class="brief">
     <div class="chips" id="chips" role="group" aria-label="Тип задачи"></div>
@@ -315,7 +230,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </div></section>
 
-<footer><div class="wrap"><span>Telegram: <a href="https://t.me/killouha">@killouha</a> · Почта: <a href="mailto:seremenko135@gmail.com">seremenko135@gmail.com</a></span><a href="#top">Наверх</a></div></footer>
+<footer><div class="wrap"><span>Telegram: <a href="https://t.me/Tasts10">@Tasts10</a> · Почта: <a href="mailto:seremenko135@gmail.com">seremenko135@gmail.com</a></span><a href="#top">Наверх</a></div></footer>
 
 <script>
 {
@@ -324,7 +239,6 @@ const S=[
  {id:"console",k:"Консоль",n:"Консольные программы",l:"Быстро",d:"Скрипты на Python и C++, которые делают рутину за вас: обрабатывают файлы, считают, переименовывают, выгружают.",u:["Обработка сотен файлов за минуту","Автоматизация повторяющихся действий","Запуск по расписанию"],q:["Что программа получает на вход","Что должна выдать","На какой системе запускать"]},
  {id:"desktop",k:"Десктоп",n:"Программы с окном",l:"Средне",d:"Небольшие десктопные программы с простым и понятным интерфейсом, чтобы пользоваться мог любой человек.",u:["Кнопки, поля, таблицы в окне","Работа с файлами и базой данных","Сборка в один .exe"],q:["Что должна уметь программа","Кто будет ей пользоваться","Windows, macOS или Linux"]},
  {id:"parser",k:"Парсеры",n:"Парсеры сайтов",l:"Средне",d:"Собираю данные с сайтов: цены, товары, контакты, объявления. Результат в Excel, CSV или базе.",u:["Выгрузка в Excel или Google-таблицу","Регулярный сбор по расписанию","Обход пагинации и фильтров"],q:["Ссылка на сайт","Какие поля собирать","Разово или регулярно"]},
- {id:"site",k:"Сайты",n:"Сайты для бизнеса",l:"Средне",d:"Лендинги и сайты-визитки, которые приводят клиентов: онлайн-запись, каталог, калькулятор цены. Аккуратно на телефоне и компьютере.",u:["Онлайн-запись и заявки в Telegram","Каталог с фильтрами, калькуляторы","Адаптив под телефон и быстрая загрузка"],q:["Чем занимается бизнес","Пример сайта, который нравится","Есть ли логотип, фото и тексты"]},
  {id:"bot",k:"Боты",n:"Telegram-боты",l:"Средне",d:"От простого бота-визитки до системы с оплатой, админкой, рассылками и реферальной программой.",u:["Приём оплаты по СБП","Админ-панель и рассылки","Тикеты поддержки, рефералы"],q:["Что бот должен делать","Нужна ли оплата","Есть ли пример похожего бота"]},
  {id:"miniapp",k:"Mini App",n:"Telegram Mini App",l:"Проект",d:"Полноценное веб-приложение внутри Telegram: React на фронтенде, FastAPI на сервере, вход без регистрации.",u:["Личный кабинет внутри Telegram","Связка с ботом и оплатой","Деплой на ваш сервер"],q:["Какие экраны нужны","Есть ли дизайн","Где будет работать сервер"]}
 ];
@@ -375,7 +289,7 @@ const tick=ts=>{
 if(!reduce)raf=requestAnimationFrame(tick);
 
 const chips=document.getElementById('chips'),need=document.getElementById('need'),ok=document.getElementById('ok');
-let cur=S.findIndex(x=>x.id==='bot');
+let cur=4;
 const renderBrief=()=>{
   chips.innerHTML=S.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i==cur}">${x.k}</button>`).join('');
   need.innerHTML=['Коротко: что нужно сделать',...S[cur].q].map(x=>`<li>${x}</li>`).join('');ok.textContent='';
