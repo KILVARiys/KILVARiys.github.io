@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f2ee">
+  <meta name="color-scheme" content="light">
+  <title>ТОРК — автосервис</title>
+  <meta name="description" content="Автосервис ТОРК: ТО, диагностика, ремонт тормозов, подвески и двигателя, шиномонтаж. Цена согласуется до начала работ, фото- и видеоотчёт, гарантия 12 месяцев.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="ТОРК — на главную">
+        <svg class="logo__nut" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l12 7v14l-12 7-12-7V9z"/><circle cx="16" cy="16" r="5.5"/></svg>
+        <span>ТОРК<small>автосервис</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#calc">Калькулятор</a>
+        <a href="#process">Как работаем</a>
+        <a href="#status">Статус ремонта</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="tel:+74950000002" class="header__phone">+7 (495) 000-00-02</a>
+      <a href="#booking" class="btn btn--small header__cta">Записаться</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="dot"></span>Открыто сегодня до 21:00 · 7 постов</p>
+          <h1>Ремонт без<br>сюрпризов <mark>в&nbsp;чеке</mark></h1>
+          <p class="hero__lead">Согласуем цену до начала работ и не меняем её без вашего «да». Фото и видео каждого этапа — в Telegram. Гарантия 12 месяцев на работы и запчасти.</p>
+          <div class="hero__actions">
+            <a href="#booking" class="btn">Записаться на ремонт</a>
+            <a href="#calc" class="btn btn--ghost">Рассчитать стоимость</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <img src="img/hero.jpg" alt="Мастер проверяет уровень масла в двигателе">
+          <div class="status-chip" aria-hidden="true">
+            <div class="status-chip__head"><span class="mono">Заказ №2417</span><span class="status-chip__live">в работе</span></div>
+            <strong>Kia Rio · замена колодок</strong>
+            <div class="bar"><span style="--p: 70%"></span></div>
+            <small>Мастер отправил 3 фото · готово к 17:30</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="trust">
+          <li><b>12 мес.</b><span>гарантия на работы и запчасти</span></li>
+          <li><b>0 ₽</b><span>диагностика, если ремонтируете у нас</span></li>
+          <li><b>15 мин</b><span>приёмка с осмотром при вас</span></li>
+          <li><b>4.9 ★</b><span>1 200+ отзывов на картах</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow">Услуги</p>
+            <h2>Что ремонтируем</h2>
+          </div>
+          <p class="section__note">Цены — за работу на легковом автомобиле. Нажмите на услугу, чтобы добавить её в расчёт.</p>
+        </div>
+        <div class="services" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Калькулятор -->
+    <section class="section section--dark" id="calc">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow eyebrow--yellow">Калькулятор</p>
+          <h2>Сколько будет стоить</h2>
+        </div>
+
+        <div class="calc">
+          <div class="calc__main">
+            <div class="calc__block">
+              <p class="calc__label">1. Тип автомобиля</p>
+              <div class="segmented" role="radiogroup" aria-label="Тип автомобиля" id="carClass">
+                <button role="radio" aria-checked="true" class="is-active" data-k="1">Легковой</button>
+                <button role="radio" aria-checked="false" data-k="1.2">Кроссовер</button>
+                <button role="radio" aria-checked="false" data-k="1.3">Минивэн</button>
+                <button role="radio" aria-checked="false" data-k="1.5">Премиум</button>
+              </div>
+            </div>
+            <div class="calc__block">
+              <p class="calc__label">2. Работы</p>
+              <div class="calc__groups" id="calcGroups"></div>
+            </div>
+          </div>
+
+          <aside class="summary" id="summary" aria-live="polite">
+            <p class="calc__label">Ваш расчёт</p>
+            <ul class="summary__list" id="summaryList"></ul>
+            <p class="summary__empty" id="summaryEmpty">Отметьте работы слева — посчитаем стоимость и время.</p>
+            <div class="summary__total">
+              <div><span>Стоимость работ</span><strong id="sumPrice">0 ₽</strong></div>
+              <div><span>Займёт примерно</span><strong id="sumTime">—</strong></div>
+            </div>
+            <p class="summary__note">Точную цену с запчастями назовём после осмотра — и не изменим её без вашего согласия.</p>
+            <a href="#booking" class="btn btn--yellow btn--full" id="sumBook">Записаться с этим расчётом</a>
+            <button class="summary__clear" id="sumClear" type="button" hidden>Очистить</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как работаем -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Как работаем</p>
+          <h2>Прозрачно на каждом шаге</h2>
+        </div>
+        <ol class="process">
+          <li><span class="mono">01</span><h3>Запись</h3><p>Онлайн или по телефону. Выбираете удобное время — без очередей.</p></li>
+          <li><span class="mono">02</span><h3>Приёмка</h3><p>Осматриваем машину при вас, фиксируем пробег и все повреждения в акте.</p></li>
+          <li><span class="mono">03</span><h3>Согласование</h3><p>После диагностики присылаем смету. Работаем только после вашего «да».</p></li>
+          <li><span class="mono">04</span><h3>Ремонт с отчётом</h3><p>Фото и видео каждого этапа в Telegram. Старые запчасти отдаём вам.</p></li>
+          <li><span class="mono">05</span><h3>Выдача</h3><p>Проверочная поездка с мастером, заказ-наряд и гарантия 12 месяцев.</p></li>
+        </ol>
+
+        <div class="inside">
+          <figure class="inside__item inside__item--big"><img src="img/workshop.jpg" alt="Цех автосервиса" loading="lazy"><figcaption>7 постов и отдельный цех для двигателей</figcaption></figure>
+          <figure class="inside__item"><img src="img/lift.jpg" alt="Автомобиль на подъёмнике" loading="lazy"><figcaption>Подъёмники до 4 тонн</figcaption></figure>
+          <figure class="inside__item"><img src="img/tires.jpg" alt="Шиномонтажный станок" loading="lazy"><figcaption>Шиномонтаж до R23</figcaption></figure>
+          <figure class="inside__item"><img src="img/brakes.jpg" alt="Тормозной механизм" loading="lazy"><figcaption>Тормоза и подвеска за 1 день</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Статус ремонта -->
+    <section class="section section--tint" id="status">
+      <div class="container status">
+        <div>
+          <p class="eyebrow">Статус ремонта</p>
+          <h2>Узнайте, как идут дела у вашей машины</h2>
+          <p class="muted">Номер заказа — в SMS и в заказ-наряде. Для демо попробуйте <button type="button" class="link" data-demo="2417">2417</button> или <button type="button" class="link" data-demo="3108">3108</button>.</p>
+          <form class="status__form" id="statusForm">
+            <label class="visually-hidden" for="orderNo">Номер заказа</label>
+            <input id="orderNo" type="text" inputmode="numeric" autocomplete="off" placeholder="Номер заказа, например 2417" enterkeyhint="search" maxlength="6">
+            <button class="btn" type="submit">Проверить</button>
+          </form>
+        </div>
+        <div class="status__card" id="statusCard">
+          <p class="status__placeholder">Здесь появится ход ремонта: этапы, мастер и время готовности.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Запись -->
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Онлайн-запись</p>
+          <h2>Выберите удобное время</h2>
+        </div>
+        <form class="booking" id="bookingForm" novalidate>
+          <div class="booking__when">
+            <p class="calc__label">Дата</p>
+            <div class="days" id="days" role="radiogroup" aria-label="Дата визита"></div>
+            <p class="calc__label">Время <span class="muted" id="slotsHint"></span></p>
+            <div class="slots" id="slots" role="radiogroup" aria-label="Время визита"></div>
+            <small class="form__error" id="slotError" aria-live="polite"></small>
+          </div>
+
+          <div class="booking__who">
+            <div class="form__field">
+              <label for="bCar">Автомобиль</label>
+              <input id="bCar" name="car" type="text" placeholder="Марка, модель, год" autocomplete="off" enterkeyhint="next">
+            </div>
+            <div class="form__field">
+              <label for="bWhat">Что сделать или что беспокоит</label>
+              <textarea id="bWhat" name="what" rows="3" placeholder="Например: стучит спереди справа на кочках"></textarea>
+            </div>
+            <div class="form__row">
+              <div class="form__field">
+                <label for="bName">Имя</label>
+                <input id="bName" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="given-name" enterkeyhint="next">
+                <small class="form__error" aria-live="polite"></small>
+              </div>
+              <div class="form__field">
+                <label for="bPhone">Телефон</label>
+                <input id="bPhone" name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" enterkeyhint="done">
+                <small class="form__error" aria-live="polite"></small>
+              </div>
+            </div>
+            <label class="form__check"><input type="checkbox" id="bAgree"><span>Согласен(на) на обработку персональных данных</span></label>
+            <button class="btn btn--full" type="submit" id="bSubmit">Записаться</button>
+            <div class="form__success" id="bSuccess" role="status" hidden></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--tint" id="faq">
+      <div class="container faq">
+        <div>
+          <p class="eyebrow">Вопросы</p>
+          <h2>Частые вопросы</h2>
+          <figure class="faq__photo"><img src="img/worn-disc.jpg" alt="Изношенный тормозной диск" loading="lazy"><figcaption>Так выглядит диск, который пора менять. Покажем вам старые детали после ремонта.</figcaption></figure>
+        </div>
+        <div class="faq__list">
+          <details>
+            <summary>Можно привезти свои запчасти?</summary>
+            <div><p>Да. Гарантия на работу сохраняется, а на сами детали её даёт продавец. Если запчасть окажется неподходящей, предупредим до установки.</p></div>
+          </details>
+          <details>
+            <summary>Что если при ремонте найдут что-то ещё?</summary>
+            <div><p>Остановим работы, пришлём фото и новую смету. Продолжим только после вашего подтверждения — по телефону или в Telegram.</p></div>
+          </details>
+          <details>
+            <summary>Сохраняется ли гарантия дилера?</summary>
+            <div><p>Да. Работаем по регламенту производителя, используем допущенные масла и запчасти, ставим отметку в сервисную книжку.</p></div>
+          </details>
+          <details>
+            <summary>Где ждать, пока идёт ремонт?</summary>
+            <div><p>В зоне отдыха есть кофе, Wi-Fi и окно в цех. На долгий ремонт можем дать подменный автомобиль.</p></div>
+          </details>
+          <details>
+            <summary>Как оплатить?</summary>
+            <div><p>Картой, наличными, по QR или по счёту для юрлиц. Оплата — только после выдачи и проверочной поездки.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section" id="contacts">
+      <div class="container contacts">
+        <div>
+          <p class="eyebrow">Контакты</p>
+          <h2>Как нас найти</h2>
+          <dl class="contacts__list">
+            <div><dt>Адрес</dt><dd>Варшавское шоссе, 95, стр. 3<br>въезд со стороны промзоны</dd></div>
+            <div><dt>Режим работы</dt><dd>Пн–Сб 8:00–21:00<br>Вс 10:00–18:00</dd></div>
+            <div><dt>Телефон</dt><dd><a href="tel:+74950000002">+7 (495) 000-00-02</a></dd></div>
+          </dl>
+        </div>
+        <div class="map" aria-label="Схема проезда">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+            <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e2e0d9" stroke-width="1"/></pattern></defs>
+            <rect width="400" height="300" fill="#eceae4"/><rect width="400" height="300" fill="url(#grid)"/>
+            <path d="M120 -10 L160 310" stroke="#fff" stroke-width="30"/>
+            <path d="M120 -10 L160 310" stroke="#d8d5cc" stroke-width="2" stroke-dasharray="10 8"/>
+            <path d="M-10 200 L410 170" stroke="#fff" stroke-width="12"/>
+            <g fill="#dcd9d0"><rect x="190" y="40" width="70" height="50"/><rect x="300" y="60" width="80" height="70"/><rect x="20" y="40" width="80" height="60"/><rect x="200" y="220" width="90" height="60"/></g>
+            <path d="M160 185 H240 V125" fill="none" stroke="#16181b" stroke-width="3" stroke-dasharray="6 5"/>
+            <rect x="222" y="98" width="56" height="34" fill="#ffcc00" stroke="#16181b" stroke-width="2"/>
+            <text x="250" y="120" text-anchor="middle" font-family="Oswald, sans-serif" font-size="14" font-weight="600" fill="#16181b">ТОРК</text>
+            <text x="32" y="290" font-family="Golos Text, sans-serif" font-size="11" fill="#7a7c80" transform="rotate(-82 140 260)">Варшавское ш.</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo"><svg class="logo__nut" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l12 7v14l-12 7-12-7V9z"/><circle cx="16" cy="16" r="5.5"/></svg><span>ТОРК<small>автосервис</small></span></a>
+      <p>© 2026 ТОРК. Концепт сайта для портфолио.</p>
+      <p class="footer__credits">Фото — Wikimedia Commons: Shixart1985, Iain Cameron, Riley from Christchurch (CC BY 2.0); Martin Vorel (CC BY-SA 4.0); Visitor7 (CC BY-SA 3.0); Bukk (Public domain).</p>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" id="mobileCta">
+    <a href="tel:+74950000002" class="mobile-cta__phone" aria-label="Позвонить">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    </a>
+    <a href="#booking" class="btn mobile-cta__btn" id="mobileCtaBtn">Записаться на ремонт</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="color-scheme" content="dark">
+  <title>NORD MOTORS — автосалон</title>
+  <meta name="description" content="NORD MOTORS — новые автомобили и авто с пробегом с гарантией. Каталог в наличии, кредит за 1 час, trade-in и тест-драйв.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="NORD MOTORS — на главную"><span class="logo__mark"></span>NORD<b>MOTORS</b></a>
+      <nav class="nav" id="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#credit">Кредит</a>
+        <a href="#tradein">Trade-in</a>
+        <a href="#why">Гарантии</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="tel:+74950000001" class="header__phone">+7 (495) 000-00-01</a>
+      <a href="#request" class="btn btn--small header__cta" data-type="Тест-драйв">Тест-драйв</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="img/cars/mercedes-e.jpg" alt="">
+      </div>
+      <div class="container hero__inner">
+        <p class="eyebrow">Автосалон в Москве · с 2012 года</p>
+        <h1>Автомобиль, в котором<br>вы <span class="accent">уверены</span></h1>
+        <p class="hero__lead">Новые машины и авто с пробегом после проверки по 120 пунктам. Кредит за 1 час, trade-in за 30 минут и гарантия 1 год на каждый автомобиль.</p>
+
+        <form class="search" id="quickSearch">
+          <label class="search__field">
+            <span>Марка</span>
+            <select id="qsBrand"><option value="">Любая</option></select>
+          </label>
+          <label class="search__field">
+            <span>Кузов</span>
+            <select id="qsBody">
+              <option value="">Любой</option>
+              <option value="crossover">Кроссовер</option>
+              <option value="sedan">Седан</option>
+              <option value="wagon">Универсал</option>
+            </select>
+          </label>
+          <label class="search__field">
+            <span>Цена до</span>
+            <select id="qsPrice">
+              <option value="">Без ограничений</option>
+              <option value="3000000">3 млн ₽</option>
+              <option value="4000000">4 млн ₽</option>
+              <option value="6000000">6 млн ₽</option>
+              <option value="9000000">9 млн ₽</option>
+            </select>
+          </label>
+          <button class="btn search__btn" type="submit" id="qsSubmit">Показать авто</button>
+        </form>
+
+        <ul class="hero__stats">
+          <li><strong>350+</strong><span>авто в наличии</span></li>
+          <li><strong>1 час</strong><span>на одобрение кредита</span></li>
+          <li><strong>120</strong><span>пунктов проверки</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="brands" aria-label="Марки в наличии">
+      <div class="brands__track">
+        <span>Mercedes-Benz</span><span>BMW</span><span>Lexus</span><span>Audi</span><span>Toyota</span><span>Volkswagen</span><span>Kia</span><span>Hyundai</span><span>Geely</span><span>Haval</span>
+      </div>
+    </div>
+
+    <!-- Каталог -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow">Каталог</p>
+            <h2>В наличии сейчас</h2>
+          </div>
+          <p class="section__note">Цены указаны с учётом НДС. Ежемесячный платёж — предварительный расчёт при взносе 20% на 7 лет.</p>
+        </div>
+
+        <div class="filters" id="filters">
+          <div class="segmented" role="radiogroup" aria-label="Состояние">
+            <button role="radio" aria-checked="true" class="is-active" data-cond="">Все</button>
+            <button role="radio" aria-checked="false" data-cond="new">Новые</button>
+            <button role="radio" aria-checked="false" data-cond="used">С пробегом</button>
+          </div>
+          <div class="chips" aria-label="Тип кузова">
+            <button class="chip is-active" data-body="">Все кузова</button>
+            <button class="chip" data-body="crossover">Кроссоверы</button>
+            <button class="chip" data-body="sedan">Седаны</button>
+            <button class="chip" data-body="wagon">Универсалы</button>
+          </div>
+          <div class="filters__selects">
+            <label class="select">
+              <span class="visually-hidden">Марка</span>
+              <select id="fBrand"><option value="">Все марки</option></select>
+            </label>
+            <label class="select">
+              <span class="visually-hidden">Цена до</span>
+              <select id="fPrice">
+                <option value="">Любая цена</option>
+                <option value="3000000">до 3 млн ₽</option>
+                <option value="4000000">до 4 млн ₽</option>
+                <option value="6000000">до 6 млн ₽</option>
+                <option value="9000000">до 9 млн ₽</option>
+              </select>
+            </label>
+            <label class="select">
+              <span class="visually-hidden">Сортировка</span>
+              <select id="fSort">
+                <option value="price-asc">Сначала дешевле</option>
+                <option value="price-desc">Сначала дороже</option>
+                <option value="year-desc">Сначала новее</option>
+                <option value="km-asc">Меньше пробег</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <p class="catalog__count" id="count" aria-live="polite"></p>
+        <div class="cars" id="cars"></div>
+        <div class="empty" id="empty" hidden>
+          <p><strong>Под эти условия машин нет.</strong> Попробуйте расширить цену или выбрать другой кузов — или оставьте заявку, и мы подберём авто под заказ.</p>
+          <button class="btn btn--ghost" id="resetFilters">Сбросить фильтры</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Кредит -->
+    <section class="section section--surface" id="credit">
+      <div class="container credit">
+        <div class="credit__info">
+          <p class="eyebrow">Автокредит</p>
+          <h2>Рассчитайте платёж за минуту</h2>
+          <p class="muted">Работаем с 14 банками и отправляем заявку во все сразу. Ответ — в течение часа, можно без первого взноса.</p>
+          <ul class="ticks">
+            <li>Ставка от 14,9% по программам партнёров</li>
+            <li>Досрочное погашение без комиссий</li>
+            <li>Trade-in можно зачесть как первый взнос</li>
+          </ul>
+        </div>
+
+        <div class="calc" id="calc">
+          <label class="calc__row">
+            <span class="calc__label">Автомобиль</span>
+            <select id="cCar"></select>
+          </label>
+
+          <div class="calc__row">
+            <div class="calc__label-row">
+              <label class="calc__label" for="cDown">Первый взнос</label>
+              <output id="cDownOut" for="cDown"></output>
+            </div>
+            <input type="range" id="cDown" min="0" max="70" step="5" value="20">
+          </div>
+
+          <div class="calc__row">
+            <span class="calc__label">Срок</span>
+            <div class="segmented segmented--full" role="radiogroup" aria-label="Срок кредита" id="cTerm">
+              <button role="radio" aria-checked="false" data-term="24">2 года</button>
+              <button role="radio" aria-checked="false" data-term="36">3 года</button>
+              <button role="radio" aria-checked="false" data-term="60">5 лет</button>
+              <button role="radio" aria-checked="true" class="is-active" data-term="84">7 лет</button>
+            </div>
+          </div>
+
+          <div class="calc__result">
+            <div>
+              <span class="calc__label">Платёж в месяц</span>
+              <strong class="calc__payment" id="cPayment">—</strong>
+            </div>
+            <dl class="calc__details">
+              <div><dt>Сумма кредита</dt><dd id="cLoan">—</dd></div>
+              <div><dt>Ставка</dt><dd>14,9%</dd></div>
+              <div><dt>Переплата</dt><dd id="cOver">—</dd></div>
+            </dl>
+          </div>
+          <a href="#request" class="btn btn--full" id="cApply" data-type="Кредит">Отправить заявку в банки</a>
+          <p class="calc__note">Расчёт предварительный и не является офертой.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trade-in -->
+    <section class="section" id="tradein">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Trade-in</p>
+          <h2>Сдайте свой автомобиль<br>в зачёт нового</h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">01</span>
+            <h3>Заявка</h3>
+            <p>Оставьте марку, год и пробег — менеджер сразу назовёт предварительную цену.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">02</span>
+            <h3>Осмотр за 30 минут</h3>
+            <p>Проверяем кузов, двигатель и историю по базам. Вы ждёте в лаунж-зоне с кофе.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">03</span>
+            <h3>Новый автомобиль</h3>
+            <p>Стоимость вашей машины идёт в первый взнос. Уезжаете в тот же день.</p>
+          </li>
+        </ol>
+        <a href="#request" class="btn btn--ghost" data-type="Trade-in">Оценить мой автомобиль</a>
+      </div>
+    </section>
+
+    <!-- Гарантии -->
+    <section class="section section--surface" id="why">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Почему нам доверяют</p>
+          <h2>Покупка без сюрпризов</h2>
+        </div>
+        <div class="why">
+          <div class="why__item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/></svg>
+            <h3>Проверка по 120 пунктам</h3>
+            <p>Диагностика двигателя, коробки, подвески и толщины ЛКП. Отчёт отдаём вам на руки.</p>
+          </div>
+          <div class="why__item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5zM14 3v5h5M9 13h6M9 17h4"/></svg>
+            <h3>Юридическая чистота</h3>
+            <p>Проверяем залоги, ограничения и ДТП. Если что-то всплывёт после покупки — выкупим авто обратно.</p>
+          </div>
+          <div class="why__item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v4l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+            <h3>Гарантия 1 год</h3>
+            <p>На двигатель и коробку передач — даже для авто с пробегом. Без ограничения по километрам.</p>
+          </div>
+          <div class="why__item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg>
+            <h3>Обмен 14 дней</h3>
+            <p>Если машина не подошла, обменяем на другую из наличия в течение двух недель.</p>
+          </div>
+        </div>
+
+        <div class="reviews">
+          <blockquote class="review">
+            <p>«Взял Tiguan с пробегом. Показали отчёт по проверке, толщиномер прошёлся по каждой детали при мне. Через полгода — ни одного вопроса к машине.»</p>
+            <footer><strong>Дмитрий</strong> · Volkswagen Tiguan</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>«Сдала старый Solaris в trade-in, оценили честно, кредит одобрили за 40 минут. Уехала на новой машине в тот же день.»</p>
+            <footer><strong>Екатерина</strong> · Haval Jolion</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>«Никто не давил и не навязывал допы. Дали спокойно покататься на тест-драйве по трассе и по городу.»</p>
+            <footer><strong>Игорь</strong> · Lexus RX</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Заявка -->
+    <section class="section" id="request">
+      <div class="container request">
+        <div class="request__info">
+          <p class="eyebrow">Заявка</p>
+          <h2>Запишитесь на тест-драйв или консультацию</h2>
+          <p class="muted">Перезвоним в течение 10 минут в рабочее время. Машину подготовим и прогреем к вашему приезду.</p>
+        </div>
+
+        <form class="form" id="requestForm" novalidate>
+          <div class="segmented segmented--full segmented--wrap" role="radiogroup" aria-label="Тип заявки" id="rType">
+            <button type="button" role="radio" aria-checked="true" class="is-active" data-value="Тест-драйв">Тест-драйв</button>
+            <button type="button" role="radio" aria-checked="false" data-value="Кредит">Кредит</button>
+            <button type="button" role="radio" aria-checked="false" data-value="Trade-in">Trade-in</button>
+            <button type="button" role="radio" aria-checked="false" data-value="Консультация">Консультация</button>
+          </div>
+
+          <div class="form__field">
+            <label for="rCar">Автомобиль</label>
+            <select id="rCar" name="car"><option value="">Пока не выбрал</option></select>
+          </div>
+          <div class="form__field" id="rTradeField" hidden>
+            <label for="rTrade">Ваш автомобиль для trade-in</label>
+            <input id="rTrade" name="trade" type="text" placeholder="Марка, модель, год, пробег" autocomplete="off">
+          </div>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="rName">Имя</label>
+              <input id="rName" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="given-name" enterkeyhint="next" required>
+              <small class="form__error" aria-live="polite"></small>
+            </div>
+            <div class="form__field">
+              <label for="rPhone">Телефон</label>
+              <input id="rPhone" name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" enterkeyhint="done" required>
+              <small class="form__error" aria-live="polite"></small>
+            </div>
+          </div>
+          <div class="form__field" id="rDateField">
+            <label for="rDate">Удобная дата</label>
+            <input id="rDate" name="date" type="date">
+          </div>
+          <label class="form__check">
+            <input type="checkbox" id="rAgree">
+            <span>Согласен(на) на обработку персональных данных</span>
+          </label>
+          <button type="submit" class="btn btn--full" id="rSubmit">Отправить заявку</button>
+          <div class="form__success" id="rSuccess" role="status" hidden>
+            <strong>Заявка отправлена.</strong>
+            <span>Менеджер перезвонит в течение 10 минут.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section section--surface" id="contacts">
+      <div class="container contacts">
+        <div>
+          <p class="eyebrow">Контакты</p>
+          <h2>Приезжайте в шоурум</h2>
+          <dl class="contacts__list">
+            <div><dt>Адрес</dt><dd>Ленинградское шоссе, 120<br>5 минут от МКАД</dd></div>
+            <div><dt>Шоурум</dt><dd>Ежедневно 9:00 – 21:00</dd></div>
+            <div><dt>Телефон</dt><dd><a href="tel:+74950000001">+7 (495) 000-00-01</a></dd></div>
+          </dl>
+        </div>
+        <div class="map" aria-label="Схема проезда">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+            <rect width="400" height="300" fill="#15171b"/>
+            <g stroke="#23262c" stroke-width="16" fill="none" stroke-linecap="round">
+              <path d="M-10 60 Q200 120 410 40"/><path d="M60 -10 L140 310"/><path d="M260 -10 L320 310"/>
+            </g>
+            <path d="M-10 230 L410 170" stroke="#2c3038" stroke-width="26" fill="none"/>
+            <path d="M-10 230 L410 170" stroke="#3a3f48" stroke-width="2" stroke-dasharray="12 10" fill="none"/>
+            <g fill="#1c1f24"><rect x="160" y="80" width="80" height="60" rx="6"/><rect x="20" y="110" width="80" height="70" rx="6"/><rect x="330" y="80" width="60" height="70" rx="6"/><rect x="170" y="230" width="90" height="60" rx="6"/></g>
+            <circle cx="215" cy="190" r="30" fill="#ff6a1a" opacity=".18"/>
+            <path d="M215 156c-12 0-21 9-21 21 0 16 21 33 21 33s21-17 21-33c0-12-9-21-21-21z" fill="#ff6a1a"/>
+            <circle cx="215" cy="177" r="7" fill="#0b0c0e"/>
+            <text x="250" y="160" fill="#9ba0a8" font-family="Onest, sans-serif" font-size="12">NORD MOTORS</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo"><span class="logo__mark"></span>NORD<b>MOTORS</b></a>
+      <p>© 2026 NORD MOTORS. Концепт сайта для портфолио, не является публичной офертой.</p>
+      <p class="footer__credits">Фото автомобилей — Wikimedia Commons: Vauxford, Alexander Migl, Alexander-93, Carlito714, Milhouse35 (CC BY-SA 4.0); Throwawayacc222 (CC0).</p>
+    </div>
+  </footer>
+
+  <!-- Мобильная панель -->
+  <div class="mobile-cta" id="mobileCta">
+    <a href="tel:+74950000001" class="mobile-cta__phone" aria-label="Позвонить">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    </a>
+    <a href="#request" class="btn mobile-cta__btn" data-type="Тест-драйв">Записаться на тест-драйв</a>
+  </div>
+
+  <!-- Карточка автомобиля -->
+  <dialog class="modal" id="carModal" aria-labelledby="mTitle">
+    <button class="modal__close" id="mClose" aria-label="Закрыть">×</button>
+    <div class="modal__media"><img id="mImg" src="" alt=""></div>
+    <div class="modal__body">
+      <span class="badge" id="mBadge"></span>
+      <h3 id="mTitle"></h3>
+      <p class="modal__price"><strong id="mPrice"></strong><span id="mMonthly"></span></p>
+      <dl class="specs" id="mSpecs"></dl>
+      <p class="modal__label">В комплектации</p>
+      <ul class="ticks ticks--compact" id="mFeatures"></ul>
+      <div class="modal__actions">
+        <a href="#request" class="btn" id="mTest" data-type="Тест-драйв">Записаться на тест-драйв</a>
+        <a href="#credit" class="btn btn--ghost" id="mCredit">Рассчитать кредит</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
