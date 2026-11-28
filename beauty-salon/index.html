@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbf7f3">
+  <meta name="color-scheme" content="light">
+  <title>MIRRA — студия красоты</title>
+  <meta name="description" content="MIRRA — студия красоты в центре города: стрижки и окрашивание, маникюр, уход за лицом, брови и ресницы. Онлайн-запись.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">MIRRA<span>beauty studio</span></a>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#masters">Мастера</a>
+        <a href="#works">Работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="tel:+74950000000" class="header__phone">+7 (495) 000-00-00</a>
+      <a href="#booking" class="btn btn--small header__cta">Записаться</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Студия красоты · с 2016 года</p>
+          <h1>Красота, в которой<br><em>вы узнаёте себя</em></h1>
+          <p class="hero__lead">Стрижки, окрашивание, ногтевой сервис и уход за лицом. Мастера с опытом от 5 лет, премиальная косметика и спокойная атмосфера без спешки.</p>
+          <div class="hero__actions">
+            <a href="#booking" class="btn">Записаться онлайн</a>
+            <a href="#services" class="btn btn--ghost">Смотреть цены</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>4.9</strong><span>рейтинг на картах</span></li>
+            <li><strong>12</strong><span>мастеров</span></li>
+            <li><strong>18 000+</strong><span>визитов</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="arch arch--main"><img src="img/works/balayage.jpg" alt="" style="object-position: 60% center"></div>
+          <div class="arch arch--small"><img src="img/works/nude-manicure.jpg" alt="" style="object-position: 70% 50%"></div>
+          <div class="hero__badge">
+            <span class="hero__badge-num">−15%</span>
+            <span>на первый визит</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+      <div class="container features__grid">
+        <div class="feature">
+          <span class="feature__icon">✦</span>
+          <h3>Стерильность</h3>
+          <p>Инструменты проходят 3 этапа обработки, крафт-пакеты вскрываются при вас.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">❋</span>
+          <h3>Премиальная косметика</h3>
+          <p>Работаем на Kérastase, Davines, Luxio и Christina — только оригинал.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">◐</span>
+          <h3>Без ожидания</h3>
+          <p>Начинаем точно ко времени записи, а пока — кофе или травяной чай.</p>
+        </div>
+        <div class="feature">
+          <span class="feature__icon">♡</span>
+          <h3>Гарантия</h3>
+          <p>Если что-то не понравилось — исправим бесплатно в течение 7 дней.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Услуги и цены</p>
+          <h2>Всё для вашего образа</h2>
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="hair">Волосы</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="nails">Ногти</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="face">Лицо</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="brows">Брови и ресницы</button>
+        </div>
+
+        <p class="price__hint">Нажмите на услугу, чтобы узнать, как проходит процедура</p>
+        <div class="price is-active" data-panel="hair">
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-1"><span class="price__main"><span class="price__title">Женская стрижка</span><span class="price__sub">Консультация, мытьё, укладка</span></span><span class="price__side"><span class="price__value">от 2 500 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-1"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Обсуждаем образ, длину и то, как вы обычно укладываетесь</li><li>Мытьё с подобранным под тип волос шампунем и маской</li><li>Стрижка с учётом роста волос и формы лица</li><li>Укладка и короткий урок: как повторить её дома</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>60–90 мин</dd><dt>Результат</dt><dd>Форма держится 6–8 недель</dd></dl><button class="btn btn--small service__book" data-title="Женская стрижка">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-2"><span class="price__main"><span class="price__title">Окрашивание в один тон</span><span class="price__sub">Корни или полная длина</span></span><span class="price__side"><span class="price__value">от 4 800 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-2"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Диагностика волос и подбор оттенка по палитре</li><li>Нанесение краски на корни или по всей длине</li><li>Мытьё, стабилизация цвета и уходовая маска</li><li>Сушка и лёгкая укладка</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>1,5–2,5 ч</dd><dt>Результат</dt><dd>Цвет держится 6–8 недель</dd></dl><button class="btn btn--small service__book" data-title="Окрашивание в один тон">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-3"><span class="price__main"><span class="price__title">AirTouch / балаяж</span><span class="price__sub">Сложное окрашивание с тонированием</span></span><span class="price__side"><span class="price__value">от 9 500 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-3"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Консультация по референсам: где будут светлые пряди и насколько контрастно</li><li>Разделение прядей и выдувание феном коротких волос — так переход получается мягким</li><li>Осветление с защитой структуры волос (Olaplex / K18)</li><li>Тонирование до нужного оттенка</li><li>Восстанавливающий уход, стрижка кончиков и укладка</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>4–6 ч</dd><dt>Результат</dt><dd>Можно не обновлять 3–4 месяца</dd></dl><button class="btn btn--small service__book" data-title="AirTouch / балаяж">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-4"><span class="price__main"><span class="price__title">Уход Kérastase Fusio-Dose</span><span class="price__sub">Индивидуальный коктейль для волос</span></span><span class="price__side"><span class="price__value">2 200 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-4"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Диагностика: сухость, ломкость, потеря блеска</li><li>Смешиваем концентрат и бустер именно под ваши волосы</li><li>Нанесение на 5–10 минут и лёгкий массаж кожи головы</li><li>Сушка с термозащитой</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>30–40 мин</dd><dt>Результат</dt><dd>Эффект на 3–4 мытья</dd></dl><button class="btn btn--small service__book" data-title="Уход Kérastase Fusio-Dose">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-5"><span class="price__main"><span class="price__title">Вечерняя укладка</span><span class="price__sub">Локоны, пучки, собранные причёски</span></span><span class="price__side"><span class="price__value">от 3 000 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-5"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Подбираем образ под платье, макияж и событие</li><li>Подготовка волос: объём у корней и термозащита</li><li>Локоны, пучок или собранная причёска</li><li>Фиксация и шпильки в запас с собой</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>1–1,5 ч</dd><dt>Результат</dt><dd>Держится весь вечер и ночь</dd></dl><button class="btn btn--small service__book" data-title="Вечерняя укладка">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+        </div>
+
+        <div class="price" data-panel="nails">
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-6"><span class="price__main"><span class="price__title">Маникюр с покрытием гель-лак</span><span class="price__sub">Комбинированный маникюр, выравнивание</span></span><span class="price__side"><span class="price__value">2 400 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-6"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Бережное снятие старого покрытия</li><li>Аппаратная и ножничная обработка кутикулы</li><li>Придаём форму и выравниваем ногтевую пластину базой</li><li>Покрытие цветом в 2 слоя и топ</li><li>Масло для кутикулы и крем для рук</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>1,5–2 ч</dd><dt>Результат</dt><dd>Носится 3–4 недели без сколов</dd></dl><button class="btn btn--small service__book" data-title="Маникюр с покрытием гель-лак">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-7"><span class="price__main"><span class="price__title">Педикюр с покрытием</span><span class="price__sub">Аппаратная обработка стоп</span></span><span class="price__side"><span class="price__value">3 200 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-7"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Снятие старого покрытия</li><li>Аппаратная обработка стоп: убираем огрубевшую кожу и натоптыши</li><li>Обработка пальцев и кутикулы</li><li>Гель-лак в любом цвете</li><li>Увлажняющий крем для стоп</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>1,5–2 ч</dd><dt>Результат</dt><dd>Покрытие держится 4–6 недель</dd></dl><button class="btn btn--small service__book" data-title="Педикюр с покрытием">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-8"><span class="price__main"><span class="price__title">Наращивание ногтей</span><span class="price__sub">Любая длина и форма</span></span><span class="price__side"><span class="price__value">от 3 900 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-8"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Обсуждаем длину и форму: миндаль, квадрат, балерина</li><li>Маникюр и подготовка ногтей</li><li>Наращивание гелем на верхние формы</li><li>Опил, придание формы и покрытие цветом</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>2,5–3 ч</dd><dt>Результат</dt><dd>Коррекция через 3–4 недели</dd></dl><button class="btn btn--small service__book" data-title="Наращивание ногтей">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-9"><span class="price__main"><span class="price__title">Дизайн</span><span class="price__sub">Френч, втирка, роспись — за 1 ноготь</span></span><span class="price__side"><span class="price__value">от 100 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-9"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Френч, втирка, стемпинг, наклейки</li><li>Ручная роспись: цветы, линии, абстракция</li><li>Можно принести свой референс — повторим</li><li>Делается вместе с маникюром</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>+10–40 мин</dd><dt>Результат</dt><dd>Цена — за один ноготь</dd></dl><button class="btn btn--small service__book" data-title="Дизайн">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-10"><span class="price__main"><span class="price__title">SPA-уход для рук</span><span class="price__sub">Скраб, маска, парафинотерапия</span></span><span class="price__side"><span class="price__value">1 200 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-10"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Сахарный скраб для рук</li><li>Питательная маска</li><li>Тёплые парафиновые варежки на 15 минут</li><li>Массаж рук с кремом</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>30 мин</dd><dt>Результат</dt><dd>Кожа мягкая около недели</dd></dl><button class="btn btn--small service__book" data-title="SPA-уход для рук">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+        </div>
+
+        <div class="price" data-panel="face">
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-11"><span class="price__main"><span class="price__title">Комбинированная чистка</span><span class="price__sub">Ультразвук + мануальная</span></span><span class="price__side"><span class="price__value">4 500 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-11"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Демакияж и очищение</li><li>Распаривание и ультразвуковая чистка</li><li>Мануальная чистка проблемных зон</li><li>Успокаивающая маска</li><li>Крем с SPF и рекомендации по домашнему уходу</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>1,5 ч</dd><dt>Результат</dt><dd>Рекомендуем раз в 1–2 месяца</dd></dl><button class="btn btn--small service__book" data-title="Комбинированная чистка">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-12"><span class="price__main"><span class="price__title">Пилинг Christina</span><span class="price__sub">Подбор по типу кожи</span></span><span class="price__side"><span class="price__value">от 3 500 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-12"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Диагностика кожи и подбор пилинга: от мягкого до срединного</li><li>Подготовка и обезжиривание кожи</li><li>Нанесение пилинга с контролем реакции кожи</li><li>Нейтрализация, маска и защитный крем</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>45–60 мин</dd><dt>Результат</dt><dd>Курс из 4–6 процедур</dd></dl><button class="btn btn--small service__book" data-title="Пилинг Christina">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-13"><span class="price__main"><span class="price__title">Массаж лица</span><span class="price__sub">Скульптурный или лимфодренажный, 50 мин</span></span><span class="price__side"><span class="price__value">3 800 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-13"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Очищение и подбор масла или крема</li><li>Скульптурный массаж — подтягивает овал лица</li><li>Или лимфодренажный — убирает отёки</li><li>Маска и уходовый крем</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>50 мин</dd><dt>Результат</dt><dd>Курс из 8–10 процедур</dd></dl><button class="btn btn--small service__book" data-title="Массаж лица">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-14"><span class="price__main"><span class="price__title">Уходовая программа</span><span class="price__sub">Увлажнение, лифтинг или anti-age</span></span><span class="price__side"><span class="price__value">от 4 200 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-14"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Подбор программы: увлажнение, лифтинг или anti-age</li><li>Очищение и тонизирование</li><li>Сыворотка, массаж и альгинатная маска</li><li>Финальный уход по типу кожи</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>60–75 мин</dd><dt>Результат</dt><dd>Можно разово или курсом</dd></dl><button class="btn btn--small service__book" data-title="Уходовая программа">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+        </div>
+
+        <div class="price" data-panel="brows">
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-15"><span class="price__main"><span class="price__title">Архитектура бровей</span><span class="price__sub">Коррекция и окрашивание</span></span><span class="price__side"><span class="price__value">1 900 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-15"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Подбираем форму под черты лица</li><li>Разметка</li><li>Окрашивание краской или хной</li><li>Коррекция пинцетом или воском</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>45 мин</dd><dt>Результат</dt><dd>Форма держится 3–4 недели</dd></dl><button class="btn btn--small service__book" data-title="Архитектура бровей">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-16"><span class="price__main"><span class="price__title">Долговременная укладка бровей</span><span class="price__sub">С окрашиванием и уходом</span></span><span class="price__side"><span class="price__value">2 700 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-16"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Очищение и разметка формы</li><li>Составы, которые фиксируют волоски в нужном направлении</li><li>Окрашивание</li><li>Коррекция формы и питательное масло</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>1 ч</dd><dt>Результат</dt><dd>Эффект 4–6 недель</dd></dl><button class="btn btn--small service__book" data-title="Долговременная укладка бровей">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-17"><span class="price__main"><span class="price__title">Ламинирование ресниц</span><span class="price__sub">Эффект до 8 недель</span></span><span class="price__side"><span class="price__value">2 900 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-17"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Подбор силиконового валика под длину ресниц</li><li>Подкручивание и фиксация составами</li><li>Окрашивание</li><li>Питательный состав с кератином</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>1–1,5 ч</dd><dt>Результат</dt><dd>Эффект до 8 недель</dd></dl><button class="btn btn--small service__book" data-title="Ламинирование ресниц">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+          <div class="service">
+            <button class="price__row" aria-expanded="false" aria-controls="svc-18"><span class="price__main"><span class="price__title">Наращивание ресниц</span><span class="price__sub">Классика, 2D–3D</span></span><span class="price__side"><span class="price__value">от 3 300 ₽</span><span class="price__toggle" aria-hidden="true"></span></span></button>
+            <div class="service__details" id="svc-18"><div class="service__inner"><div class="service__body">
+              <div><p class="service__label">Как проходит</p><ol class="service__steps"><li>Подбираем эффект: натуральный, лисий, кукольный</li><li>Выбор объёма: классика, 2D или 3D</li><li>Поштучное наращивание гипоаллергенным клеем</li><li>Расчёсывание и рекомендации по уходу</li></ol></div>
+              <div class="service__meta"><dl><dt>Длительность</dt><dd>2–2,5 ч</dd><dt>Результат</dt><dd>Коррекция через 2–3 недели</dd></dl><button class="btn btn--small service__book" data-title="Наращивание ресниц">Записаться на услугу</button></div>
+            </div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Мастера -->
+    <section class="section section--tinted" id="masters">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Команда</p>
+          <h2>Наши мастера</h2>
+        </div>
+        <div class="masters">
+          <article class="master">
+            <div class="master__photo"><img src="img/masters/anna.jpg" alt="Анна Королёва" loading="lazy"></div>
+            <h3>Анна Королёва</h3>
+            <p class="master__role">Топ-стилист, колорист</p>
+            <p class="master__exp">Опыт 11 лет</p>
+            <a href="#booking" class="master__book" data-master="Анна Королёва">Записаться →</a>
+          </article>
+          <article class="master">
+            <div class="master__photo"><img src="img/masters/elena.jpg" alt="Елена Смирнова" loading="lazy"></div>
+            <h3>Елена Смирнова</h3>
+            <p class="master__role">Мастер ногтевого сервиса</p>
+            <p class="master__exp">Опыт 8 лет</p>
+            <a href="#booking" class="master__book" data-master="Елена Смирнова">Записаться →</a>
+          </article>
+          <article class="master">
+            <div class="master__photo"><img src="img/masters/victoria.jpg" alt="Виктория Мельник" loading="lazy"></div>
+            <h3>Виктория Мельник</h3>
+            <p class="master__role">Косметолог-эстетист</p>
+            <p class="master__exp">Опыт 9 лет</p>
+            <a href="#booking" class="master__book" data-master="Виктория Мельник">Записаться →</a>
+          </article>
+          <article class="master">
+            <div class="master__photo"><img src="img/masters/daria.jpg" alt="Дарья Лебедева" loading="lazy"></div>
+            <h3>Дарья Лебедева</h3>
+            <p class="master__role">Бровист, лэшмейкер</p>
+            <p class="master__exp">Опыт 6 лет</p>
+            <a href="#booking" class="master__book" data-master="Дарья Лебедева">Записаться →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Работы -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow">Портфолио</p>
+            <h2>Наши работы</h2>
+          </div>
+          <a href="#" class="link-arrow">Больше в Instagram →</a>
+        </div>
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--tall"><img src="img/works/balayage.jpg" alt="Балаяж" loading="lazy" style="object-position: 58% center"><figcaption>Балаяж · Анна</figcaption></figure>
+          <figure class="gallery__item"><img src="img/works/nude-manicure.jpg" alt="Нюд-маникюр" loading="lazy" style="object-position: center 45%"><figcaption>Нюд-маникюр · Елена</figcaption></figure>
+          <figure class="gallery__item"><img src="img/works/updo.jpg" alt="Вечерняя укладка" loading="lazy" style="object-position: center 35%"><figcaption>Вечерняя укладка · Анна</figcaption></figure>
+          <figure class="gallery__item gallery__item--wide"><img src="img/works/airtouch.jpg" alt="Окрашивание AirTouch" loading="lazy" style="object-position: center 40%"><figcaption>AirTouch · Анна</figcaption></figure>
+          <figure class="gallery__item"><img src="img/works/french.jpg" alt="Френч" loading="lazy"><figcaption>Френч · Елена</figcaption></figure>
+          <figure class="gallery__item"><img src="img/works/facial.jpg" alt="Уход за лицом" loading="lazy" style="object-position: center 60%"><figcaption>Уход за лицом · Виктория</figcaption></figure>
+          <figure class="gallery__item"><img src="img/works/nail-art.jpg" alt="Дизайн ногтей" loading="lazy"><figcaption>Дизайн ногтей · Елена</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section section--dark" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow eyebrow--light">Отзывы</p>
+          <h2>Что говорят гости</h2>
+        </div>
+        <div class="slider">
+          <div class="slider__track" id="sliderTrack">
+            <blockquote class="review">
+              <p>«Хожу к Анне уже третий год. Ни разу не было, чтобы цвет получился не таким, как мы договорились. И очень уютно — как в гостях у подруги.»</p>
+              <footer><strong>Мария</strong> · окрашивание</footer>
+            </blockquote>
+            <blockquote class="review">
+              <p>«Маникюр держится три недели без единого скола. Отдельное спасибо за то, что принимают точно по времени.»</p>
+              <footer><strong>Ольга</strong> · маникюр</footer>
+            </blockquote>
+            <blockquote class="review">
+              <p>«После курса у Виктории кожа стала ровнее, ушли воспаления. Всё объясняют и не навязывают лишнего.»</p>
+              <footer><strong>Алина</strong> · уход за лицом</footer>
+            </blockquote>
+          </div>
+          <div class="slider__controls">
+            <button class="slider__btn" id="prev" aria-label="Предыдущий отзыв">←</button>
+            <div class="slider__dots" id="dots"></div>
+            <button class="slider__btn" id="next" aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Запись -->
+    <section class="section" id="booking">
+      <div class="container booking">
+        <div class="booking__info">
+          <p class="eyebrow">Онлайн-запись</p>
+          <h2>Запишитесь на удобное время</h2>
+          <p>Оставьте заявку — администратор перезвонит в течение 15 минут, подтвердит время и ответит на вопросы.</p>
+          <p class="booking__promo">Скидка <strong>15%</strong> на первый визит при записи через сайт.</p>
+        </div>
+        <form class="form" id="bookingForm" novalidate>
+          <div class="form__field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="given-name" enterkeyhint="next" required>
+            <small class="form__error" aria-live="polite"></small>
+          </div>
+          <div class="form__field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" enterkeyhint="next" required>
+            <small class="form__error" aria-live="polite"></small>
+          </div>
+          <div class="form__field">
+            <label for="service">Услуга</label>
+            <select id="service" name="service" required>
+              <option value="">Выберите услугу</option>
+              <option>Стрижка / укладка</option>
+              <option>Окрашивание</option>
+              <option>Маникюр / педикюр</option>
+              <option>Уход за лицом</option>
+              <option>Брови и ресницы</option>
+              <option>Нужна консультация</option>
+            </select>
+            <small class="form__error" aria-live="polite"></small>
+          </div>
+          <div class="form__field">
+            <label for="master">Мастер</label>
+            <select id="master" name="master">
+              <option value="">Любой свободный</option>
+              <option>Анна Королёва</option>
+              <option>Елена Смирнова</option>
+              <option>Виктория Мельник</option>
+              <option>Дарья Лебедева</option>
+            </select>
+          </div>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="date">Дата</label>
+              <input id="date" name="date" type="date" required>
+              <small class="form__error" aria-live="polite"></small>
+            </div>
+            <div class="form__field">
+              <label for="time">Время</label>
+              <select id="time" name="time" required>
+                <option value="">—</option>
+              </select>
+              <small class="form__error" aria-live="polite"></small>
+            </div>
+          </div>
+          <label class="form__check">
+            <input type="checkbox" id="agree" required>
+            <span>Согласна(ен) на обработку персональных данных</span>
+          </label>
+          <button type="submit" class="btn btn--full">Отправить заявку</button>
+          <div class="form__success" id="formSuccess" role="status" hidden>
+            <strong>Спасибо! Заявка принята.</strong>
+            <span>Мы перезвоним вам в течение 15 минут.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section section--tinted" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info">
+          <p class="eyebrow">Контакты</p>
+          <h2>Ждём вас в гости</h2>
+          <dl>
+            <dt>Адрес</dt><dd>ул. Цветочная, 12, 2 этаж<br>м. Пушкинская, 3 минуты пешком</dd>
+            <dt>Время работы</dt><dd>Ежедневно 9:00 – 21:00</dd>
+            <dt>Телефон</dt><dd><a href="tel:+74950000000">+7 (495) 000-00-00</a></dd>
+          </dl>
+          <div class="socials">
+            <a href="#">Telegram</a><a href="#">WhatsApp</a><a href="#">VK</a>
+          </div>
+        </div>
+        <div class="map" aria-label="Схема проезда">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+            <rect width="400" height="300" fill="var(--map-bg)"/>
+            <g stroke="var(--map-road)" stroke-width="14" fill="none" stroke-linecap="round">
+              <path d="M-10 90 L410 120"/><path d="M-10 220 L410 200"/>
+              <path d="M120 -10 L150 310"/><path d="M290 -10 L270 310"/>
+            </g>
+            <g fill="var(--map-block)">
+              <rect x="20" y="130" width="100" height="70" rx="6"/><rect x="170" y="20" width="90" height="80" rx="6"/>
+              <rect x="300" y="140" width="80" height="50" rx="6"/><rect x="20" y="10" width="80" height="60" rx="6"/>
+              <rect x="170" y="230" width="80" height="60" rx="6"/>
+            </g>
+            <circle cx="210" cy="160" r="26" fill="var(--accent)" opacity=".2"/>
+            <path d="M210 128c-12 0-21 9-21 21 0 16 21 33 21 33s21-17 21-33c0-12-9-21-21-21z" fill="var(--accent)"/>
+            <circle cx="210" cy="149" r="7" fill="#fff"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo logo--light">MIRRA<span>beauty studio</span></a>
+      <p>© 2026 MIRRA. Концепт сайта для портфолио.</p>
+      <p class="footer__credits">Портреты мастеров сгенерированы ИИ (thispersondoesnotexist.com). Фото работ — Wikimedia Commons:
+        Nan Palmero, Emily Love, Fing'rs, Jessica Branstetter (CC BY 2.0); Theknowhau, Köttbulleledaren (CC BY-SA 4.0); Keyfwellness (CC0).</p>
+    </div>
+  </footer>
+
+  <!-- Мобильная панель записи -->
+  <div class="mobile-cta" id="mobileCta">
+    <a href="tel:+74950000000" class="mobile-cta__phone" aria-label="Позвонить">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    </a>
+    <a href="#booking" class="btn mobile-cta__btn">Записаться онлайн</a>
+  </div>
+
+  <!-- Просмотр работ -->
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр работы">
+    <img src="" alt="" id="lightboxImg">
+    <p id="lightboxCaption"></p>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">×</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
