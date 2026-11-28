@@ -148,6 +148,21 @@ a.tier{transition:transform .16s var(--ease-out)}
 .kb span{padding:7px 8px;border-radius:9px;background:color-mix(in srgb,var(--ink) 14%,transparent);color:light-dark(#10223a,#e8f1fa);font-size:13px;font-weight:500;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kb span:first-child{grid-column:span 2}
 @media(max-width:600px){.tiers{grid-template-columns:minmax(0,1fr)}}
+.ma{display:flex;flex-direction:column;gap:10px;padding:14px clamp(12px,3vw,20px) 16px;flex:1;font-size:13px}
+.ma-s{padding:9px 12px;border-radius:12px;background:var(--card);color:var(--mute)}
+.ma-c{display:flex;gap:6px;overflow:hidden}
+.ma-c span,.ma-st span{flex:none;padding:5px 11px;border-radius:999px;background:var(--card);font-weight:500;white-space:nowrap}
+.ma-c .on,.ma-st .on{background:#6d5dfc;color:#fff}
+.ma-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ma-p{display:flex;flex-direction:column;gap:2px;padding:8px;border-radius:14px;background:var(--card);min-width:0}
+.ma-i{position:relative;display:grid;place-items:center;aspect-ratio:4/3;border-radius:10px;font-size:44px;line-height:1;margin-bottom:4px}
+.ma-i em{position:absolute;top:6px;left:6px;padding:1px 6px;border-radius:6px;background:#e5484d;color:#fff;font:600 11px sans-serif;font-style:normal}
+.ma-p b{font-weight:700;font-size:14px}
+.ma-p s{color:var(--mute);font-weight:400;font-size:12px}
+.ma-p small{color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ma-add{margin-top:4px;padding:5px;border-radius:9px;background:color-mix(in srgb,#6d5dfc 16%,transparent);color:light-dark(#4b3cd6,#b9b0ff);text-align:center;font-weight:600;font-size:12px}
+.ma-st{display:flex;gap:6px;flex-wrap:wrap;font-size:12px}
+.ma-pay{padding:11px;border-radius:12px;background:#6d5dfc;color:#fff;text-align:center;font-weight:600;font-size:14px}
 .stack-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
 .lang{border-top:4px solid var(--sky);padding-top:14px}
 .lang.o{border-color:var(--org)}
@@ -323,11 +338,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <p>Своя логика и база данных, подписки и оплата, админ-панель и рассылки.</p>
       <span class="ex">Пример: Crypto Alert Bot ↓</span>
     </a>
-    <div class="tier">
+    <a class="tier has cur" href="#bot-shop">
       <div class="tp"><b>Продвинутый</b><span><em>₽₽₽</em></span></div>
       <p>Mini App внутри Telegram, интеграции с внешними сервисами, высокая нагрузка.</p>
-      <span class="ex">Пример скоро появится</span>
-    </div>
+      <span class="ex">Пример: магазин в Telegram ↓</span>
+    </a>
   </div>
   <div class="works">
     <!-- Bot articles follow the tier order: Базовый, Средний, Продвинутый. Add the next bot after #bot-crypto. -->
@@ -383,6 +398,37 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </ul>
         <div class="tags"><span>Python</span><span>aiogram 3</span><span>PostgreSQL</span><span>Redis</span><span>FastAPI</span><span>Docker</span></div>
         <div class="go"><a class="btn" href="https://t.me/Tasts10">Обсудить похожего бота</a></div>
+      </div>
+    </article>
+    <article class="w" id="bot-shop" style="--acc:#6d5dfc;scroll-margin-top:90px">
+      <div class="shot" role="img" aria-label="Пример интернет-магазина в Telegram Mini App: товары с ценами, корзина и кнопка оплаты 1 590 рублей">
+        <div class="tg" aria-hidden="true">
+          <div class="tg-h"><i style="background:linear-gradient(135deg,#8b7bff,#5a46e0)">TS</i><div><b>Telegram Shop</b><small>мини-приложение</small></div></div>
+          <div class="ma">
+            <div class="ma-s">🔍 Поиск по названию или артикулу</div>
+            <div class="ma-c"><span class="on">Все</span><span>Одежда</span><span>Аксессуары</span><span>Для дома</span></div>
+            <div class="ma-g">
+              <div class="ma-p"><div class="ma-i" style="background:linear-gradient(160deg,#8b7bff,#c7bfff)">☕</div><b>1 590 ₽</b><small>Термокружка Travel</small><span class="ma-add">В корзине · 1</span></div>
+              <div class="ma-p"><div class="ma-i" style="background:linear-gradient(160deg,#ff9a3c,#ffd3a8)">👜<em>−20%</em></div><b>990 ₽ <s>1 240 ₽</s></b><small>Шопер Canvas</small><span class="ma-add">+ В корзину</span></div>
+            </div>
+            <div class="ma-st"><span class="on">Ожидает оплаты</span><span>Резерв товара 29:58</span></div>
+            <div class="ma-pay">Оплатить 1 590 ₽</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="niche">Интернет-магазин <span class="lvl-b">Продвинутый уровень</span></span>
+        <h3>Магазин в Telegram<small>Бот, Mini App с каталогом и оплатой, веб-админка</small></h3>
+        <p>Покупатель открывает магазин прямо в Telegram, без регистрации: смотрит каталог, выбирает размер и цвет, оформляет доставку или самовывоз и платит, не выходя из чата. Владелец ведёт товары, остатки и заказы в веб-админке, а уведомления о заказах приходят в Telegram.</p>
+        <ul>
+          <li>Каталог с категориями, поиском, фильтрами и сортировкой, варианты товара со своими остатками, избранное и корзина</li>
+          <li>Оплата через Telegram Payments: картой через провайдера или в Telegram Stars, сумма и валюта проверяются на сервере</li>
+          <li>Товар резервируется при оформлении: последний экземпляр не продать дважды, неоплаченный резерв снимается сам</li>
+          <li>Админка: продажи на графике, товары с фото и массовым редактированием, статусы заказов, возвраты, клиенты, журнал действий</li>
+          <li>Безопасность: проверка подписи Telegram, защита от подмены цены и чужих заказов, 95 автотестов</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>aiogram 3</span><span>FastAPI</span><span>PostgreSQL</span><span>React</span><span>Mini App</span><span>Docker</span></div>
+        <div class="go"><a class="btn" href="https://t.me/Tasts10">Обсудить похожий магазин</a></div>
       </div>
     </article>
   </div>
