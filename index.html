@@ -193,7 +193,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </style>
 </head>
 <body>
-<nav aria-label="Основное меню"><div class="wrap"><a class="logo" href="#top">Портфолио</a><span class="links"><a href="#services">Услуги</a><a href="#works">Сайты</a><a href="#bots">Боты</a><a href="#cases">Проекты</a><a href="#stack">Стек</a><a href="#how">Как работаю</a></span><a class="btn" href="https://t.me/Tasts10">Написать в Telegram</a></div></nav>
+<nav aria-label="Основное меню"><div class="wrap"><a class="logo" href="#top">Портфолио</a><span class="links"><a href="#services">Услуги</a><a href="#parsers">Парсеры</a><a href="#works">Сайты</a><a href="#bots">Боты</a><a href="#cases">Проекты</a><a href="#stack">Стек</a><a href="#how">Как работаю</a></span><a class="btn" href="https://t.me/Tasts10">Написать в Telegram</a></div></nav>
 
 <header class="band hero" id="top"><div class="wrap">
   <div class="top">
@@ -201,7 +201,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <span class="eyebrow">Беру новые задачи</span>
       <h1>От Excel-таблицы до Telegram-бота с Mini App. Довожу задачу до результата.</h1>
       <p class="lead">Разработчик с опытом 3 года. Делаю сайты для бизнеса, Telegram-ботов и Mini App, парсеры, программы и автоматизацию таблиц. Свой сервис с ботом и оплатой веду сам, так что знаю, как это работает в бою.</p>
-      <div class="acts"><a class="btn" href="https://t.me/Tasts10">Обсудить задачу в Telegram</a><a class="btn ghost" href="#works">Смотреть работы</a></div>
+      <div class="acts"><a class="btn" href="https://t.me/Tasts10">Обсудить задачу в Telegram</a><a class="btn ghost" href="#parsers">Смотреть работы</a></div>
     </div>
     <div class="stats">
       <div class="stat o"><b>3 года</b><span>в программировании</span></div>
@@ -216,6 +216,46 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section class="band" id="services" style="padding-top:20px"><div class="wrap">
   <div class="sec-h"><h2>Что я делаю</h2><p>Семь станций одной линии. Можно заказать одну задачу на 15 минут, а можно проект целиком: бот, сайт внутри Telegram, сервер и оплату.</p></div>
   <div class="svc" id="svc"></div>
+</div></section>
+
+<section class="band" id="parsers" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
+  <div class="sec-h"><h2>Парсеры сайтов</h2><p>Собираю данные с сайтов по нужным условиям и отдаю их в удобном виде: таблица, Excel, CSV. Только реальные данные с сайта, честная работа с ограничениями и понятный интерфейс.</p></div>
+  <!-- Kinds of parsing tasks. To add an example: turn its <div class="tier"> into <a class="tier has" href="#parser-ID"> and add an <article> below. -->
+  <div class="tiers">
+    <a class="tier has cur" href="#parser-wb">
+      <div class="tp"><b>Маркетплейсы</b></div>
+      <p>Товары, цены, скидки, рейтинги и отзывы с Wildberries, Ozon и других площадок.</p>
+      <span class="ex">Пример: Wildberries Parser ↓</span>
+    </a>
+    <div class="tier">
+      <div class="tp"><b>Объявления</b></div>
+      <p>Avito, ЦИАН, Авто.ру: новые объявления по фильтрам, цены и контакты продавцов.</p>
+      <span class="ex">Пример скоро появится</span>
+    </div>
+    <div class="tier">
+      <div class="tp"><b>Сайты конкурентов</b></div>
+      <p>Каталоги и прайсы конкурентов, отслеживание изменений цен по расписанию.</p>
+      <span class="ex">Пример скоро появится</span>
+    </div>
+  </div>
+  <div class="works">
+    <article class="w" id="parser-wb" style="--acc:#7b2cbf;scroll-margin-top:90px">
+      <a class="shot" href="wb-parser/examples/headphones_example.xlsx" download aria-label="Скачать пример выгрузки парсера Wildberries в Excel"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Streamlit · парсер Wildberries</span></div><div class="pic"><img src="img/works/wb-parser.jpg" alt="Интерфейс парсера Wildberries: параметры поиска, прогресс сбора и таблица найденных товаров с фото" width="1200" height="750" loading="lazy" decoding="async"></div></a>
+      <div>
+        <span class="niche">Маркетплейсы</span>
+        <h3>Wildberries Parser<small>Поиск товаров по фильтрам с выгрузкой в Excel</small></h3>
+        <p>Задаёте ключевое слово, категорию или ссылку и условия отбора, а парсер собирает подходящие товары с нескольких страниц выдачи. Данные настоящие: сайт открывается в окне браузера, как у обычного посетителя, без обхода защиты.</p>
+        <ul>
+          <li>Фильтры работают вместе: цена, рейтинг товара и рейтинг продавца, отзывы, скидка, нужное количество товаров</li>
+          <li>Удаление дубликатов по артикулу, «Нет данных» вместо выдуманных значений</li>
+          <li>Прогресс в реальном времени, остановка сбора, понятные сообщения об ошибках</li>
+          <li>Экспорт в CSV и оформленный XLSX: заголовки, форматы чисел, кликабельные ссылки</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>Playwright</span><span>Streamlit</span><span>pandas</span><span>openpyxl</span></div>
+        <div class="go"><a class="btn" href="https://t.me/Tasts10">Обсудить парсер</a><a class="btn ghost" href="wb-parser/examples/headphones_example.xlsx" download>Пример выгрузки (Excel) ↓</a></div>
+      </div>
+    </article>
+  </div>
 </div></section>
 
 <section class="band" id="works" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
