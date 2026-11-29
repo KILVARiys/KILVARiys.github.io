@@ -203,6 +203,7 @@ footer{background:#0a1626;color:#9fb3c8;font-size:14px;padding:22px max(5vw,16px
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:900px){.hero .top,.sec-h,.why,.cta .wrap,.w{grid-template-columns:minmax(0,1fr)}.w:nth-child(even) .shot{order:0}.cg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.c,.c.big{grid-column:span 1}.c.main{grid-column:span 2;grid-template-columns:minmax(0,1fr)}.c.wide{grid-column:span 2;grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:24px}}
 @media(max-width:600px){nav .links{display:none}.cg{grid-template-columns:minmax(0,1fr)}.c.main,.c.wide{grid-column:span 1}.fig{height:560px}.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){nav .wrap{gap:10px}nav .btn{padding:0 14px;font-size:14px}}
 @media(max-width:1080px){nav .links{display:none}nav .wrap{justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.shot,.shot img,.fig circle.o{transition:none}.btn:hover,.shot:hover{transform:none}.shot:hover img{transform:none}}
 </style>
@@ -242,16 +243,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <p>Товары, цены, скидки, рейтинги и отзывы с Wildberries, Ozon и других площадок.</p>
       <span class="ex">Пример: Wildberries Parser ↓</span>
     </a>
-    <div class="tier">
+    <a class="tier has cur" href="#parser-autoru">
       <div class="tp"><b>Объявления</b></div>
       <p>Avito, ЦИАН, Авто.ру: новые объявления по фильтрам, цены и контакты продавцов.</p>
-      <span class="ex">Пример скоро появится</span>
-    </div>
-    <div class="tier">
+      <span class="ex">Пример: Auto.ru Parser ↓</span>
+    </a>
+    <a class="tier has cur" href="#parser-prices">
       <div class="tp"><b>Сайты конкурентов</b></div>
       <p>Каталоги и прайсы конкурентов, отслеживание изменений цен по расписанию.</p>
-      <span class="ex">Пример скоро появится</span>
-    </div>
+      <span class="ex">Пример: монитор цен ↓</span>
+    </a>
   </div>
   <div class="works">
     <article class="w" id="parser-wb" style="--acc:#7b2cbf;scroll-margin-top:90px">
@@ -270,13 +271,63 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="go"><a class="btn" href="https://t.me/Tasts10">Обсудить парсер</a><a class="btn ghost" href="wb-parser/examples/headphones_example.xlsx" download>Пример выгрузки (Excel) ↓</a></div>
       </div>
     </article>
+    <article class="w" id="parser-autoru" style="--acc:#db3727;scroll-margin-top:90px">
+      <a class="shot" href="autoru-parser/examples/bmw_5_moskva_example.xlsx" download aria-label="Скачать пример выгрузки парсера Auto.ru в Excel"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Streamlit · парсер Auto.ru</span></div><div class="pic"><img src="img/works/autoru-parser.jpg" alt="Интерфейс парсера Auto.ru: фильтры BMW 5 серии в Москве и таблица найденных объявлений с фото, ценой, годом и пробегом" width="1200" height="750" loading="lazy" decoding="async"></div></a>
+      <div>
+        <span class="niche">Объявления</span>
+        <h3>Auto.ru Parser<small>Поиск автомобилей по фильтрам и мониторинг новых объявлений</small></h3>
+        <p>Задаёте марку, модель, регион и условия отбора, а парсер собирает подходящие объявления с публичных страниц Auto.ru. Сохранённый поиск проверяется по расписанию, и новые машины сразу попадают в отдельную вкладку. Сайт открывается в обычном браузере, в рамках robots.txt и без обхода защиты.</p>
+        <ul>
+          <li>Фильтры работают вместе: цена, год, пробег, регион, тип продавца, кузов, двигатель, коробка, владельцы</li>
+          <li>Рейтинг продавца отдельно от рейтинга модели, «Нет данных» вместо выдуманных значений</li>
+          <li>Мониторинг каждые 15 минут – 4 часа: защита от дублей, история находок, состояние сохраняется в SQLite</li>
+          <li>Экспорт в CSV и оформленный XLSX: все результаты, только новые или по конкретному мониторингу</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>Selenium</span><span>BeautifulSoup</span><span>Streamlit</span><span>SQLite</span><span>APScheduler</span></div>
+        <div class="go"><a class="btn" href="https://t.me/Tasts10">Обсудить парсер</a><a class="btn ghost" href="autoru-parser/examples/bmw_5_moskva_example.xlsx" download>Пример выгрузки (Excel) ↓</a></div>
+      </div>
+    </article>
+    <article class="w" id="parser-prices" style="--acc:#1f7a5a;scroll-margin-top:90px">
+      <a class="shot" href="price-monitor/examples/books_example.xlsx" download aria-label="Скачать пример отчёта монитора цен конкурентов в Excel"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Streamlit · монитор цен конкурентов</span></div><div class="pic"><img src="img/works/price-monitor.jpg" alt="Интерфейс монитора цен: сводка по прайсу книжного магазина с ценами Читай-города и Буквоеда, разницей с моей ценой и цветной позицией на рынке" width="1200" height="750" loading="lazy" decoding="async"></div></a>
+      <div>
+        <span class="niche">Сайты конкурентов</span>
+        <h3>Монитор цен конкурентов<small>Ваш прайс против цен других магазинов, с историей и уведомлениями</small></h3>
+        <p>Загружаете свой прайс в Excel, а парсер находит те же товары у конкурентов, по расписанию снимает цены и наличие и показывает, где вы дороже рынка. Пример на книжной нише: Читай-город, Буквоед, Book24, Майшоп. Товары сопоставляются по ISBN, без путаницы между изданиями.</p>
+        <ul>
+          <li>Сопоставление в рамках robots.txt: поиск по сайту, где он разрешён, карта сайта, где поиск закрыт, или ссылка из прайса</li>
+          <li>Похожий товар с другим ISBN не попадает в сравнение, пока вы его не подтвердите</li>
+          <li>Сводка «моя цена / минимум у конкурентов / разница», история цен с графиком, изменения с прошлой проверки</li>
+          <li>Проверка по расписанию, уведомление в Telegram, когда конкурент снизил цену, отчёт XLSX с цветной разметкой и ссылками</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>requests</span><span>BeautifulSoup</span><span>RapidFuzz</span><span>Streamlit</span><span>SQLite</span><span>APScheduler</span></div>
+        <div class="go"><a class="btn" href="https://t.me/Tasts10">Обсудить парсер</a><a class="btn ghost" href="price-monitor/examples/books_example.xlsx" download>Пример отчёта (Excel) ↓</a></div>
+      </div>
+    </article>
   </div>
 </div></section>
 
 <section class="band" id="works" style="padding-top:clamp(20px,3vw,40px)"><div class="wrap">
   <div class="sec-h"><h2>Сайты для бизнеса</h2><p>Три демо-сайта под разные ниши. У каждого свой характер, адаптив под телефон и рабочие интерактивные блоки: запись, фильтры, калькуляторы. Откройте и попробуйте сами.</p></div>
+  <!-- Kinds of business sites. To add an example: turn its <div class="tier"> into <a class="tier has" href="#site-ID"> and add an <article> below. -->
+  <div class="tiers">
+    <a class="tier has cur" href="#site-mirra">
+      <div class="tp"><b>Салоны и услуги</b></div>
+      <p>Красота, здоровье, студии: прайс, мастера, отзывы и онлайн-запись на свободное время.</p>
+      <span class="ex">Пример: студия красоты MIRRA ↓</span>
+    </a>
+    <a class="tier has cur" href="#site-nord">
+      <div class="tp"><b>Каталоги и продажи</b></div>
+      <p>Автосалоны, магазины, застройщики: каталог с фильтрами, калькуляторы и заявки.</p>
+      <span class="ex">Пример: автосалон NORD MOTORS ↓</span>
+    </a>
+    <a class="tier has cur" href="#site-tork">
+      <div class="tp"><b>Сервис и ремонт</b></div>
+      <p>Автосервисы, мастерские, клининг: расчёт цены заранее, статус заказа и запись.</p>
+      <span class="ex">Пример: автосервис ТОРК ↓</span>
+    </a>
+  </div>
   <div class="works">
-    <article class="w" style="--acc:#b5715a">
+    <article class="w" id="site-mirra" style="--acc:#b5715a;scroll-margin-top:90px">
       <a class="shot" href="beauty-salon/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт студии красоты MIRRA"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>демо · студия красоты</span></div><div class="pic"><img src="img/works/beauty-salon.jpg" alt="Главный экран сайта студии красоты MIRRA" width="1200" height="750" loading="lazy" decoding="async"></div></a>
       <div>
         <span class="niche">Студия красоты</span>
@@ -291,7 +342,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="go"><a class="btn" href="beauty-salon/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a><a class="btn ghost" href="#bot-mirra">Бот для этого салона ↓</a></div>
       </div>
     </article>
-    <article class="w" style="--acc:#ff6a1a">
+    <article class="w" id="site-nord" style="--acc:#ff6a1a;scroll-margin-top:90px">
       <a class="shot" href="car-dealer/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт автосалона NORD MOTORS"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>демо · автосалон</span></div><div class="pic"><img src="img/works/car-dealer.jpg" alt="Главный экран сайта автосалона NORD MOTORS" width="1200" height="750" loading="lazy" decoding="async"></div></a>
       <div>
         <span class="niche">Автосалон</span>
@@ -306,7 +357,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="go"><a class="btn" href="car-dealer/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a></div>
       </div>
     </article>
-    <article class="w" style="--acc:#e6b800">
+    <article class="w" id="site-tork" style="--acc:#e6b800;scroll-margin-top:90px">
       <a class="shot" href="car-service/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт автосервиса ТОРК"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>демо · автосервис</span></div><div class="pic"><img src="img/works/car-service.jpg" alt="Главный экран сайта автосервиса ТОРК" width="1200" height="750" loading="lazy" decoding="async"></div></a>
       <div>
         <span class="niche">Автосервис</span>
