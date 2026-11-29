@@ -1,0 +1,22 @@
+{
+  "breadcrumbs": [
+    {
+      "meta_level": "MARK_LEVEL",
+      "offers_count": 1000,
+      "entities": [
+        {
+          "id": "BMW",
+          "name": "BMW",
+          "offers_count": 500,
+          "reviews_count": 9000
+        },
+        {
+          "id": "TOYOTA",
+          "name": "Toyota",
+          "offers_count": 450
+        }
+      ]
+    }
+  ],
+  "status": "SUCCESS"
+}

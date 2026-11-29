@@ -1,0 +1,375 @@
+{
+  "offers": [
+    {
+      "id": "1101",
+      "hash": "aa01",
+      "category": "CARS",
+      "section": "USED",
+      "status": "ACTIVE",
+      "car_info": {
+        "mark": "BMW",
+        "model": "5ER",
+        "mark_info": {
+          "code": "BMW",
+          "name": "BMW"
+        },
+        "model_info": {
+          "code": "5ER",
+          "name": "5 серии"
+        },
+        "body_type": "SEDAN",
+        "transmission": "AUTOMATIC",
+        "drive": "ALL_WHEEL_DRIVE",
+        "horse_power": 249,
+        "tech_param": {
+          "engine_type": "GASOLINE",
+          "displacement": 1998,
+          "power": 249,
+          "transmission": "AUTOMATIC",
+          "gear_type": "ALL_WHEEL_DRIVE",
+          "human_name": "530i xDrive 2.0 AT (249 л.с.)"
+        },
+        "rating": 4.9,
+        "reviews_count": 1200
+      },
+      "price_info": {
+        "price": 3900000,
+        "currency": "RUR",
+        "rur_price": 3900000
+      },
+      "documents": {
+        "year": 2020,
+        "owners_number": 1,
+        "vin": "WBAJA51020B000001"
+      },
+      "state": {
+        "mileage": 85000,
+        "condition": "CONDITION_OK",
+        "image_urls": [
+          {
+            "sizes": {
+              "320x240": "//avatars.mds.yandex.net/1101/320x240",
+              "1200x900": "//avatars.mds.yandex.net/1101/1200x900"
+            }
+          }
+        ]
+      },
+      "seller_type": "PRIVATE",
+      "seller": {
+        "name": "Алексей",
+        "location": {
+          "region_info": {
+            "name": "Москва"
+          },
+          "address": "Москва"
+        },
+        "rating": 4.8,
+        "reviews_count": 12
+      },
+      "additional_info": {
+        "creation_date": "1764000000000"
+      },
+      "url": "https://auto.ru/cars/used/sale/bmw/5er/1101-aa01/",
+      "price_history": [
+        {
+          "price": 4100000
+        },
+        {
+          "price": 3900000
+        }
+      ]
+    },
+    {
+      "id": "1102",
+      "hash": "aa02",
+      "category": "CARS",
+      "section": "USED",
+      "status": "ACTIVE",
+      "car_info": {
+        "mark": "BMW",
+        "model": "5ER",
+        "mark_info": {
+          "code": "BMW",
+          "name": "BMW"
+        },
+        "model_info": {
+          "code": "5ER",
+          "name": "5 серии"
+        },
+        "body_type": "SEDAN",
+        "transmission": "AUTOMATIC",
+        "drive": "ALL_WHEEL_DRIVE",
+        "horse_power": 249,
+        "tech_param": {
+          "engine_type": "GASOLINE",
+          "displacement": 1998,
+          "power": 249,
+          "transmission": "AUTOMATIC",
+          "gear_type": "ALL_WHEEL_DRIVE",
+          "human_name": "530i xDrive 2.0 AT (249 л.с.)"
+        },
+        "rating": 4.9,
+        "reviews_count": 1200
+      },
+      "price_info": {
+        "price": 3200000,
+        "currency": "RUR",
+        "rur_price": 3200000
+      },
+      "documents": {
+        "year": 2019,
+        "owners_number": 1,
+        "vin": "WBAJA51020B000001"
+      },
+      "state": {
+        "mileage": 140000,
+        "condition": "CONDITION_OK",
+        "image_urls": [
+          {
+            "sizes": {
+              "320x240": "//avatars.mds.yandex.net/1102/320x240",
+              "1200x900": "//avatars.mds.yandex.net/1102/1200x900"
+            }
+          }
+        ]
+      },
+      "seller_type": "COMMERCIAL",
+      "seller": {
+        "name": "Автодом",
+        "location": {
+          "region_info": {
+            "name": "Москва"
+          },
+          "address": "Москва"
+        }
+      },
+      "additional_info": {
+        "creation_date": "1764000000000"
+      },
+      "url": "https://auto.ru/cars/used/sale/bmw/5er/1102-aa02/",
+      "salon": {
+        "name": "Автодом BMW",
+        "rating": 4.6,
+        "reviews_count": 340
+      }
+    },
+    {
+      "id": "1103",
+      "hash": "aa03",
+      "category": "CARS",
+      "section": "USED",
+      "status": "ACTIVE",
+      "car_info": {
+        "mark": "BMW",
+        "model": "5ER",
+        "mark_info": {
+          "code": "BMW",
+          "name": "BMW"
+        },
+        "model_info": {
+          "code": "5ER",
+          "name": "5 серии"
+        },
+        "body_type": "SEDAN",
+        "transmission": "AUTOMATIC",
+        "drive": "ALL_WHEEL_DRIVE",
+        "horse_power": 190,
+        "tech_param": {
+          "engine_type": "DIESEL",
+          "displacement": 1998,
+          "power": 190,
+          "transmission": "AUTOMATIC",
+          "gear_type": "ALL_WHEEL_DRIVE",
+          "human_name": "520d 2.0 AT (190 л.с.)"
+        },
+        "rating": 4.9,
+        "reviews_count": 1200
+      },
+      "price_info": {
+        "price": 2300000,
+        "currency": "RUR",
+        "rur_price": 2300000
+      },
+      "documents": {
+        "year": 2017,
+        "owners_number": 1,
+        "vin": "WBAJA51020B000001"
+      },
+      "state": {
+        "mileage": 190000,
+        "condition": "CONDITION_OK",
+        "image_urls": [
+          {
+            "sizes": {
+              "320x240": "//avatars.mds.yandex.net/1103/320x240",
+              "1200x900": "//avatars.mds.yandex.net/1103/1200x900"
+            }
+          }
+        ]
+      },
+      "seller_type": "PRIVATE",
+      "seller": {
+        "name": "Иван",
+        "location": {
+          "region_info": {
+            "name": "Санкт-Петербург"
+          },
+          "address": "Санкт-Петербург"
+        }
+      },
+      "additional_info": {
+        "creation_date": "1764000000000"
+      },
+      "url": "https://auto.ru/cars/used/sale/bmw/5er/1103-aa03/"
+    },
+    {
+      "id": "1104",
+      "hash": "aa04",
+      "category": "CARS",
+      "section": "USED",
+      "status": "ACTIVE",
+      "car_info": {
+        "mark": "TOYOTA",
+        "model": "CAMRY",
+        "mark_info": {
+          "code": "TOYOTA",
+          "name": "Toyota"
+        },
+        "model_info": {
+          "code": "CAMRY",
+          "name": "Camry"
+        },
+        "body_type": "SEDAN",
+        "transmission": "AUTOMATIC",
+        "drive": "ALL_WHEEL_DRIVE",
+        "horse_power": 200,
+        "tech_param": {
+          "engine_type": "GASOLINE",
+          "displacement": 1998,
+          "power": 200,
+          "transmission": "AUTOMATIC",
+          "gear_type": "ALL_WHEEL_DRIVE",
+          "human_name": "2.5 AT (200 л.с.)"
+        },
+        "rating": 4.9,
+        "reviews_count": 1200
+      },
+      "price_info": {
+        "price": 2900000,
+        "currency": "RUR",
+        "rur_price": 2900000
+      },
+      "documents": {
+        "year": 2021,
+        "owners_number": 1,
+        "vin": "XW7B*******12345"
+      },
+      "state": {
+        "mileage": 60000,
+        "condition": "CONDITION_OK",
+        "image_urls": [
+          {
+            "sizes": {
+              "320x240": "//avatars.mds.yandex.net/1104/320x240",
+              "1200x900": "//avatars.mds.yandex.net/1104/1200x900"
+            }
+          }
+        ]
+      },
+      "seller_type": "PRIVATE",
+      "seller": {
+        "name": "Мария",
+        "location": {
+          "region_info": {
+            "name": "Москва"
+          },
+          "address": "Москва"
+        },
+        "rating": 3.9,
+        "reviews_count": 2
+      },
+      "additional_info": {
+        "creation_date": "1764000000000"
+      },
+      "url": "https://auto.ru/cars/used/sale/toyota/camry/1104-aa04/"
+    },
+    {
+      "id": "1105",
+      "hash": "aa05",
+      "category": "CARS",
+      "section": "USED",
+      "status": "ACTIVE",
+      "car_info": {
+        "mark": "BMW",
+        "model": "5ER",
+        "mark_info": {
+          "code": "BMW",
+          "name": "BMW"
+        },
+        "model_info": {
+          "code": "5ER",
+          "name": "5 серии"
+        },
+        "body_type": "SEDAN",
+        "transmission": "AUTOMATIC",
+        "drive": "ALL_WHEEL_DRIVE",
+        "horse_power": 249,
+        "tech_param": {
+          "engine_type": "GASOLINE",
+          "displacement": 1998,
+          "power": 249,
+          "transmission": "AUTOMATIC",
+          "gear_type": "ALL_WHEEL_DRIVE",
+          "human_name": "530i xDrive 2.0 AT (249 л.с.)"
+        },
+        "rating": 4.9,
+        "reviews_count": 1200
+      },
+      "price_info": {
+        "price": 5600000,
+        "currency": "RUR",
+        "rur_price": 5600000
+      },
+      "documents": {
+        "year": 2022,
+        "owners_number": 1,
+        "vin": "WBAJA51020B000001"
+      },
+      "state": {
+        "mileage": 30000,
+        "condition": "CONDITION_OK",
+        "image_urls": [
+          {
+            "sizes": {
+              "320x240": "//avatars.mds.yandex.net/1105/320x240",
+              "1200x900": "//avatars.mds.yandex.net/1105/1200x900"
+            }
+          }
+        ]
+      },
+      "seller_type": "COMMERCIAL",
+      "seller": {
+        "name": "Major",
+        "location": {
+          "region_info": {
+            "name": "Москва"
+          },
+          "address": "Москва"
+        },
+        "rating": 4.9,
+        "reviews_count": 58
+      },
+      "additional_info": {
+        "creation_date": "1764000000000"
+      },
+      "url": "https://auto.ru/cars/used/sale/bmw/5er/1105-aa05/"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "page_size": 5,
+    "total_offers_count": 8,
+    "total_page_count": 2
+  },
+  "status": "SUCCESS"
+}

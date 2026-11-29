@@ -1,0 +1,8 @@
+2026-11-29 12:02:23,090 INFO apscheduler.scheduler: Scheduler started
+2026-11-29 12:02:23,090 INFO services.monitoring: Планировщик мониторинга запущен
+2026-11-29 12:02:35,797 INFO parser.web_source: Загрузка https://auto.ru/moskva/cars/bmw/all/
+2026-11-29 12:02:48,666 INFO parser.web_source: Загрузка https://auto.ru/moskva/cars/bmw/5er/all/
+2026-11-29 12:02:55,912 INFO parser.collector: Сбор завершён: статус=done, получено=57, подходит=20, пропущено=0, 20.1 с
+2026-11-29 12:03:15,726 INFO parser.web_source: Загрузка https://auto.ru/moskva/cars/bmw/all/
+2026-11-29 12:03:28,375 INFO parser.web_source: Загрузка https://auto.ru/moskva/cars/bmw/5er/all/
+2026-11-29 12:03:36,732 INFO parser.collector: Сбор завершён: статус=done, получено=57, подходит=20, пропущено=0, 21.0 с

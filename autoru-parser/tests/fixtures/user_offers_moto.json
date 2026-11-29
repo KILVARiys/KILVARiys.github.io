@@ -1,0 +1,54 @@
+{
+  "offers": [
+    {
+      "id": "2201",
+      "hash": "mm01",
+      "category": "MOTO",
+      "section": "USED",
+      "moto_info": {
+        "mark": "YAMAHA",
+        "model": "MT_09",
+        "mark_info": {
+          "name": "Yamaha"
+        },
+        "model_info": {
+          "name": "MT-09"
+        },
+        "engine_type": "GASOLINE",
+        "horse_power": 119,
+        "transmission": "MECHANICAL",
+        "displacement": 889
+      },
+      "price_info": {
+        "price": 950000,
+        "rur_price": 950000
+      },
+      "documents": {
+        "year": 2020,
+        "owners_number": 2
+      },
+      "state": {
+        "mileage": 12000
+      },
+      "seller_type": "PRIVATE",
+      "seller": {
+        "name": "Дмитрий",
+        "location": {
+          "region_info": {
+            "name": "Казань"
+          }
+        }
+      },
+      "additional_info": {
+        "creation_date": "1764100000000"
+      }
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "page_size": 50,
+    "total_offers_count": 1,
+    "total_page_count": 1
+  },
+  "status": "SUCCESS"
+}

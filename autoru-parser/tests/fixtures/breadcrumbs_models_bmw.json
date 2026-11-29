@@ -1,0 +1,34 @@
+{
+  "breadcrumbs": [
+    {
+      "meta_level": "MARK_LEVEL",
+      "entities": [
+        {
+          "id": "BMW",
+          "name": "BMW"
+        }
+      ]
+    },
+    {
+      "meta_level": "MODEL_LEVEL",
+      "mark": {
+        "id": "BMW"
+      },
+      "entities": [
+        {
+          "id": "5ER",
+          "name": "5 серии"
+        },
+        {
+          "id": "X5",
+          "name": "X5"
+        },
+        {
+          "id": "3ER",
+          "name": "3 серии"
+        }
+      ]
+    }
+  ],
+  "status": "SUCCESS"
+}
